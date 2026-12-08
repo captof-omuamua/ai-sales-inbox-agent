@@ -1,0 +1,5662 @@
+{
+  "dry_run": true,
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "cls-v1",
+  "thinking_budget": 0,
+  "run_at": "2026-12-08T04:33:43.832Z",
+  "command": "node eval/run_classifier.js --dry-run",
+  "n": 210,
+  "n_ambiguous": 25,
+  "all": {
+    "n": 210,
+    "accuracy": 0.11904761904761904,
+    "macroF1": 0.023640661938534275,
+    "perClass": {
+      "interested": {
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "support": 37
+      },
+      "question": {
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "support": 32
+      },
+      "objection": {
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "support": 25
+      },
+      "not_now": {
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "support": 25
+      },
+      "referral": {
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "support": 18
+      },
+      "unsubscribe": {
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "support": 18
+      },
+      "out_of_office": {
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "support": 18
+      },
+      "bounce": {
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "support": 12
+      },
+      "other": {
+        "precision": 0.11904761904761904,
+        "recall": 1,
+        "f1": 0.21276595744680848,
+        "support": 25
+      }
+    },
+    "confusion": {
+      "interested": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 37
+      },
+      "question": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 32
+      },
+      "objection": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 25
+      },
+      "not_now": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 25
+      },
+      "referral": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 18
+      },
+      "unsubscribe": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 18
+      },
+      "out_of_office": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 18
+      },
+      "bounce": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 12
+      },
+      "other": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 25
+      }
+    }
+  },
+  "unambiguous": {
+    "n": 185,
+    "accuracy": 0.10270270270270271,
+    "macroF1": 0.020697167755991286,
+    "perClass": {
+      "interested": {
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "support": 34
+      },
+      "question": {
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "support": 30
+      },
+      "objection": {
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "support": 22
+      },
+      "not_now": {
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "support": 20
+      },
+      "referral": {
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "support": 16
+      },
+      "unsubscribe": {
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "support": 17
+      },
+      "out_of_office": {
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "support": 17
+      },
+      "bounce": {
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "support": 10
+      },
+      "other": {
+        "precision": 0.10270270270270271,
+        "recall": 1,
+        "f1": 0.18627450980392157,
+        "support": 19
+      }
+    },
+    "confusion": {
+      "interested": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 34
+      },
+      "question": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 30
+      },
+      "objection": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 22
+      },
+      "not_now": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 20
+      },
+      "referral": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 16
+      },
+      "unsubscribe": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 17
+      },
+      "out_of_office": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 17
+      },
+      "bounce": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 10
+      },
+      "other": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 19
+      }
+    }
+  },
+  "ambiguous_only": {
+    "n": 25,
+    "accuracy": 0.24,
+    "macroF1": 0.04301075268817204,
+    "perClass": {
+      "interested": {
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "support": 3
+      },
+      "question": {
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "support": 2
+      },
+      "objection": {
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "support": 3
+      },
+      "not_now": {
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "support": 5
+      },
+      "referral": {
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "support": 2
+      },
+      "unsubscribe": {
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "support": 1
+      },
+      "out_of_office": {
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "support": 1
+      },
+      "bounce": {
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "support": 2
+      },
+      "other": {
+        "precision": 0.24,
+        "recall": 1,
+        "f1": 0.3870967741935484,
+        "support": 6
+      }
+    },
+    "confusion": {
+      "interested": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 3
+      },
+      "question": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 2
+      },
+      "objection": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 3
+      },
+      "not_now": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 5
+      },
+      "referral": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 2
+      },
+      "unsubscribe": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 1
+      },
+      "out_of_office": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 1
+      },
+      "bounce": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 2
+      },
+      "other": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 6
+      }
+    }
+  },
+  "english": {
+    "n": 176,
+    "accuracy": 0.13068181818181818,
+    "macroF1": 0.02568397543271915,
+    "perClass": {
+      "interested": {
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "support": 30
+      },
+      "question": {
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "support": 26
+      },
+      "objection": {
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "support": 21
+      },
+      "not_now": {
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "support": 23
+      },
+      "referral": {
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "support": 14
+      },
+      "unsubscribe": {
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "support": 15
+      },
+      "out_of_office": {
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "support": 12
+      },
+      "bounce": {
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "support": 12
+      },
+      "other": {
+        "precision": 0.13068181818181818,
+        "recall": 1,
+        "f1": 0.23115577889447236,
+        "support": 23
+      }
+    },
+    "confusion": {
+      "interested": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 30
+      },
+      "question": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 26
+      },
+      "objection": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 21
+      },
+      "not_now": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 23
+      },
+      "referral": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 14
+      },
+      "unsubscribe": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 15
+      },
+      "out_of_office": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 12
+      },
+      "bounce": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 12
+      },
+      "other": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 23
+      }
+    }
+  },
+  "non_english": {
+    "n": 34,
+    "accuracy": 0.058823529411764705,
+    "macroF1": 0.013888888888888888,
+    "perClass": {
+      "interested": {
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "support": 7
+      },
+      "question": {
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "support": 6
+      },
+      "objection": {
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "support": 4
+      },
+      "not_now": {
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "support": 2
+      },
+      "referral": {
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "support": 4
+      },
+      "unsubscribe": {
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "support": 3
+      },
+      "out_of_office": {
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "support": 6
+      },
+      "bounce": {
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "support": 0
+      },
+      "other": {
+        "precision": 0.058823529411764705,
+        "recall": 1,
+        "f1": 0.1111111111111111,
+        "support": 2
+      }
+    },
+    "confusion": {
+      "interested": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 7
+      },
+      "question": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 6
+      },
+      "objection": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 4
+      },
+      "not_now": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 2
+      },
+      "referral": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 4
+      },
+      "unsubscribe": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 3
+      },
+      "out_of_office": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 6
+      },
+      "bounce": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 0
+      },
+      "other": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 2
+      }
+    }
+  },
+  "lenient_accuracy_all": 0.1619047619047619,
+  "fields": {
+    "return_date": {
+      "gold_with_date": 34,
+      "exact_match": 0,
+      "gold_without_date": 9,
+      "correctly_null": 9
+    },
+    "referral_email": {
+      "gold_with_email": 18,
+      "exact_match": 0
+    },
+    "proposed_dates": {
+      "gold_rows": 22,
+      "all_dates_found": 0
+    },
+    "bounce_recipient_rules": {
+      "gold_rows": 12,
+      "exact_match": 12
+    },
+    "question_field": {
+      "question_rows": 32,
+      "with_question_text": 0
+    }
+  },
+  "sources": {
+    "dry-stub": 210
+  },
+  "latency": {
+    "live_calls": 210,
+    "p50_ms": 0,
+    "p95_ms": 0,
+    "note": "per-call latency recorded at first fetch (cache stores it)"
+  },
+  "tokens": {
+    "input": 0,
+    "output": 0,
+    "calls": 210
+  },
+  "cost": {
+    "input_per_m": 0.3,
+    "output_per_m": 2.5,
+    "usd": 0,
+    "usd_per_1000_replies": 0,
+    "source": "https://aistudio.google.com/docs/pricing (gemini-3.5-flash-lite, paid tier, per 1M tokens, standard)",
+    "date": "2026-12-08",
+    "free_tier_cost_usd": 0
+  },
+  "errors": [
+    {
+      "id": "r001",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r002",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r003",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r004",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r005",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r006",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r007",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r008",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r009",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r010",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r011",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r012",
+      "gold": "objection",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r013",
+      "gold": "objection",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r014",
+      "gold": "objection",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r015",
+      "gold": "objection",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r016",
+      "gold": "objection",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r017",
+      "gold": "not_now",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r018",
+      "gold": "not_now",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r019",
+      "gold": "not_now",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r020",
+      "gold": "not_now",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r021",
+      "gold": "not_now",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r022",
+      "gold": "referral",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r023",
+      "gold": "referral",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r024",
+      "gold": "referral",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r025",
+      "gold": "referral",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r026",
+      "gold": "unsubscribe",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r027",
+      "gold": "unsubscribe",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r028",
+      "gold": "unsubscribe",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r029",
+      "gold": "unsubscribe",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r030",
+      "gold": "out_of_office",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r031",
+      "gold": "out_of_office",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r032",
+      "gold": "out_of_office",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r033",
+      "gold": "out_of_office",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r034",
+      "gold": "bounce",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r035",
+      "gold": "bounce",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r036",
+      "gold": "bounce",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r041",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r042",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r043",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r044",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r045",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r046",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r047",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r048",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r049",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": true,
+      "alt": "question",
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r050",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r051",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r052",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r053",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r054",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r055",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r056",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r057",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r058",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r059",
+      "gold": "objection",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r060",
+      "gold": "objection",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r061",
+      "gold": "objection",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r062",
+      "gold": "objection",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r063",
+      "gold": "objection",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": true,
+      "alt": "question",
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r064",
+      "gold": "objection",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r065",
+      "gold": "not_now",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r066",
+      "gold": "not_now",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r067",
+      "gold": "not_now",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r068",
+      "gold": "not_now",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r069",
+      "gold": "not_now",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r070",
+      "gold": "not_now",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": true,
+      "alt": "other",
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r071",
+      "gold": "referral",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r072",
+      "gold": "referral",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r073",
+      "gold": "referral",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r074",
+      "gold": "referral",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r075",
+      "gold": "unsubscribe",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r076",
+      "gold": "unsubscribe",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r077",
+      "gold": "unsubscribe",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r078",
+      "gold": "unsubscribe",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r079",
+      "gold": "out_of_office",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r080",
+      "gold": "out_of_office",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r081",
+      "gold": "out_of_office",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r082",
+      "gold": "out_of_office",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": true,
+      "alt": "other",
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r083",
+      "gold": "bounce",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r084",
+      "gold": "bounce",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": true,
+      "alt": "other",
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r085",
+      "gold": "bounce",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r091",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r092",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r093",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r094",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r095",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r096",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r097",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r098",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r099",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": true,
+      "alt": "question",
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r100",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r101",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r102",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r103",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r104",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r105",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r106",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r107",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r108",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r109",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r110",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r111",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r112",
+      "gold": "objection",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r113",
+      "gold": "objection",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r114",
+      "gold": "objection",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r115",
+      "gold": "objection",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r116",
+      "gold": "objection",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r117",
+      "gold": "objection",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": true,
+      "alt": "question",
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r118",
+      "gold": "objection",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r119",
+      "gold": "not_now",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r120",
+      "gold": "not_now",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r121",
+      "gold": "not_now",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r122",
+      "gold": "not_now",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": true,
+      "alt": "other",
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r123",
+      "gold": "not_now",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": true,
+      "alt": "other",
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r124",
+      "gold": "not_now",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r125",
+      "gold": "not_now",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": true,
+      "alt": "other",
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r126",
+      "gold": "referral",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r127",
+      "gold": "referral",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r128",
+      "gold": "referral",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": true,
+      "alt": "other",
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r129",
+      "gold": "referral",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r130",
+      "gold": "referral",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r131",
+      "gold": "unsubscribe",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r132",
+      "gold": "unsubscribe",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r133",
+      "gold": "unsubscribe",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r134",
+      "gold": "unsubscribe",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": true,
+      "alt": "objection",
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r135",
+      "gold": "unsubscribe",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r136",
+      "gold": "out_of_office",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r137",
+      "gold": "out_of_office",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r138",
+      "gold": "out_of_office",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r139",
+      "gold": "out_of_office",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r140",
+      "gold": "out_of_office",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r141",
+      "gold": "bounce",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r142",
+      "gold": "bounce",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r143",
+      "gold": "bounce",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r151",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r152",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r153",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r154",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r155",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r156",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r157",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r158",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r159",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": true,
+      "alt": "question",
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r160",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r161",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r162",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r163",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r164",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r165",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r166",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": true,
+      "alt": "interested",
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r167",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r168",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": true,
+      "alt": "objection",
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r169",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r170",
+      "gold": "objection",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r171",
+      "gold": "objection",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r172",
+      "gold": "objection",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r173",
+      "gold": "objection",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r174",
+      "gold": "objection",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r175",
+      "gold": "objection",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r176",
+      "gold": "objection",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": true,
+      "alt": "not_now",
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r177",
+      "gold": "not_now",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": true,
+      "alt": "interested",
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r178",
+      "gold": "not_now",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r179",
+      "gold": "not_now",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r180",
+      "gold": "not_now",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r181",
+      "gold": "not_now",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r182",
+      "gold": "not_now",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r183",
+      "gold": "not_now",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r184",
+      "gold": "referral",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r185",
+      "gold": "referral",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r186",
+      "gold": "referral",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": true,
+      "alt": "other",
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r187",
+      "gold": "referral",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r188",
+      "gold": "referral",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r189",
+      "gold": "unsubscribe",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r190",
+      "gold": "unsubscribe",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r191",
+      "gold": "unsubscribe",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r192",
+      "gold": "unsubscribe",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r193",
+      "gold": "unsubscribe",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r194",
+      "gold": "out_of_office",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r195",
+      "gold": "out_of_office",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r196",
+      "gold": "out_of_office",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r197",
+      "gold": "out_of_office",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r198",
+      "gold": "out_of_office",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r199",
+      "gold": "bounce",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": true,
+      "alt": "other",
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r200",
+      "gold": "bounce",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    },
+    {
+      "id": "r201",
+      "gold": "bounce",
+      "pred": "other",
+      "confidence": 0.5,
+      "ambiguous": false,
+      "alt": null,
+      "source": "dry-stub",
+      "summary": "[DRY-RUN STUB] not a model output"
+    }
+  ],
+  "rows": [
+    {
+      "id": "r001",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r002",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r003",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r004",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r005",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r006",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r007",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r008",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r009",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r010",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r011",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r012",
+      "gold": "objection",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r013",
+      "gold": "objection",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r014",
+      "gold": "objection",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r015",
+      "gold": "objection",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r016",
+      "gold": "objection",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r017",
+      "gold": "not_now",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r018",
+      "gold": "not_now",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r019",
+      "gold": "not_now",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r020",
+      "gold": "not_now",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r021",
+      "gold": "not_now",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r022",
+      "gold": "referral",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r023",
+      "gold": "referral",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r024",
+      "gold": "referral",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r025",
+      "gold": "referral",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r026",
+      "gold": "unsubscribe",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r027",
+      "gold": "unsubscribe",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r028",
+      "gold": "unsubscribe",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r029",
+      "gold": "unsubscribe",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r030",
+      "gold": "out_of_office",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r031",
+      "gold": "out_of_office",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r032",
+      "gold": "out_of_office",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r033",
+      "gold": "out_of_office",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r034",
+      "gold": "bounce",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r035",
+      "gold": "bounce",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r036",
+      "gold": "bounce",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r037",
+      "gold": "other",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r038",
+      "gold": "other",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r039",
+      "gold": "other",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r040",
+      "gold": "other",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r041",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r042",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r043",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r044",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r045",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r046",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r047",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r048",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r049",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r050",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r051",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r052",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r053",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r054",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r055",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r056",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r057",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r058",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r059",
+      "gold": "objection",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r060",
+      "gold": "objection",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r061",
+      "gold": "objection",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r062",
+      "gold": "objection",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r063",
+      "gold": "objection",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r064",
+      "gold": "objection",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r065",
+      "gold": "not_now",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r066",
+      "gold": "not_now",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r067",
+      "gold": "not_now",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r068",
+      "gold": "not_now",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r069",
+      "gold": "not_now",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r070",
+      "gold": "not_now",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r071",
+      "gold": "referral",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r072",
+      "gold": "referral",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r073",
+      "gold": "referral",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r074",
+      "gold": "referral",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r075",
+      "gold": "unsubscribe",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r076",
+      "gold": "unsubscribe",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r077",
+      "gold": "unsubscribe",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r078",
+      "gold": "unsubscribe",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r079",
+      "gold": "out_of_office",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r080",
+      "gold": "out_of_office",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r081",
+      "gold": "out_of_office",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r082",
+      "gold": "out_of_office",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r083",
+      "gold": "bounce",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r084",
+      "gold": "bounce",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r085",
+      "gold": "bounce",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r086",
+      "gold": "other",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r087",
+      "gold": "other",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r088",
+      "gold": "other",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r089",
+      "gold": "other",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r090",
+      "gold": "other",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r091",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r092",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r093",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r094",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r095",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r096",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r097",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r098",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r099",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r100",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r101",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r102",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r103",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r104",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r105",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r106",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r107",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r108",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r109",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r110",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r111",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r112",
+      "gold": "objection",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r113",
+      "gold": "objection",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r114",
+      "gold": "objection",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r115",
+      "gold": "objection",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r116",
+      "gold": "objection",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r117",
+      "gold": "objection",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r118",
+      "gold": "objection",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r119",
+      "gold": "not_now",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r120",
+      "gold": "not_now",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r121",
+      "gold": "not_now",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r122",
+      "gold": "not_now",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r123",
+      "gold": "not_now",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r124",
+      "gold": "not_now",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r125",
+      "gold": "not_now",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r126",
+      "gold": "referral",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r127",
+      "gold": "referral",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r128",
+      "gold": "referral",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r129",
+      "gold": "referral",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r130",
+      "gold": "referral",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r131",
+      "gold": "unsubscribe",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r132",
+      "gold": "unsubscribe",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r133",
+      "gold": "unsubscribe",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r134",
+      "gold": "unsubscribe",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r135",
+      "gold": "unsubscribe",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r136",
+      "gold": "out_of_office",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r137",
+      "gold": "out_of_office",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r138",
+      "gold": "out_of_office",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r139",
+      "gold": "out_of_office",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r140",
+      "gold": "out_of_office",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r141",
+      "gold": "bounce",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r142",
+      "gold": "bounce",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r143",
+      "gold": "bounce",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r144",
+      "gold": "other",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r145",
+      "gold": "other",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r146",
+      "gold": "other",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r147",
+      "gold": "other",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r148",
+      "gold": "other",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r149",
+      "gold": "other",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r150",
+      "gold": "other",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r151",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r152",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r153",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r154",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r155",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r156",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r157",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r158",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r159",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r160",
+      "gold": "interested",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r161",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r162",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r163",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r164",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r165",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r166",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r167",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r168",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r169",
+      "gold": "question",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r170",
+      "gold": "objection",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r171",
+      "gold": "objection",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r172",
+      "gold": "objection",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r173",
+      "gold": "objection",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r174",
+      "gold": "objection",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r175",
+      "gold": "objection",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r176",
+      "gold": "objection",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r177",
+      "gold": "not_now",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r178",
+      "gold": "not_now",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r179",
+      "gold": "not_now",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r180",
+      "gold": "not_now",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r181",
+      "gold": "not_now",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r182",
+      "gold": "not_now",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r183",
+      "gold": "not_now",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r184",
+      "gold": "referral",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r185",
+      "gold": "referral",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r186",
+      "gold": "referral",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r187",
+      "gold": "referral",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r188",
+      "gold": "referral",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r189",
+      "gold": "unsubscribe",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r190",
+      "gold": "unsubscribe",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r191",
+      "gold": "unsubscribe",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r192",
+      "gold": "unsubscribe",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r193",
+      "gold": "unsubscribe",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r194",
+      "gold": "out_of_office",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r195",
+      "gold": "out_of_office",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r196",
+      "gold": "out_of_office",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r197",
+      "gold": "out_of_office",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r198",
+      "gold": "out_of_office",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r199",
+      "gold": "bounce",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r200",
+      "gold": "bounce",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r201",
+      "gold": "bounce",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r202",
+      "gold": "other",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r203",
+      "gold": "other",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r204",
+      "gold": "other",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r205",
+      "gold": "other",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r206",
+      "gold": "other",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r207",
+      "gold": "other",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r208",
+      "gold": "other",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r209",
+      "gold": "other",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r210",
+      "gold": "other",
+      "pred": "other",
+      "confidence": 0.5,
+      "source": "dry-stub",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    }
+  ]
+}

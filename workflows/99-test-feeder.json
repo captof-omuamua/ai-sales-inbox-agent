@@ -1,0 +1,342 @@
+{
+  "name": "99 Test feeder (test only)",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## 99 Test feeder (TEST ONLY)\nPOST /webhook/test-feed {\"messages\":[{id,from_name,from_email,subject,body,headers?}]} inserts raw RFC 822 messages into the demo INBOX (labels INBOX + UNREAD) with users.messages.insert, as if they had just arrived. Nothing is sent. Deactivate this workflow in production.",
+        "height": 130,
+        "width": 640,
+        "color": 5
+      },
+      "id": "aisitestfeeder001-01",
+      "name": "Note 1",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -20,
+        -40
+      ]
+    },
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "test-feed",
+        "responseMode": "lastNode",
+        "options": {}
+      },
+      "id": "aisitestfeeder001-02",
+      "name": "Webhook test-feed",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        200,
+        120
+      ],
+      "webhookId": "test-feed-0001"
+    },
+    {
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "jsCode": "// ---- src/email.js\n// Inbound message normalisation, skip rules, bounce parsing and RFC 822 building.\nfunction addrOf(v) {\n  if (!v) return { name: '', email: '' };\n  if (typeof v === 'string') { const m = v.match(/^\\s*\"?([^\"<]*?)\"?\\s*<([^>]+)>\\s*$/); return m ? { name: m[1].trim(), email: m[2].trim().toLowerCase() } : { name: '', email: v.trim().toLowerCase() }; }\n  if (Array.isArray(v)) return addrOf(v[0]);\n  if (v.value) return addrOf(v.value);\n  if (v.address) return { name: v.name || '', email: String(v.address).toLowerCase() };\n  if (v.text) return addrOf(v.text);\n  return { name: '', email: '' };\n}\nfunction headerMap(item) {\n  const h = {};\n  const hs = item.headers;\n  if (hs && !Array.isArray(hs)) for (const [k, v] of Object.entries(hs)) h[k.toLowerCase()] = typeof v === 'string' ? v : (v && v.text) || (Array.isArray(v) ? v.join(', ') : String(v));\n  const arr = Array.isArray(hs) ? hs : (item.payload && item.payload.headers) || [];\n  for (const x of arr) if (x && x.name) h[String(x.name).toLowerCase()] = x.value;\n  return h;\n}\nfunction htmlToText(html) {\n  return String(html || '').replace(/<(script|style)[\\s\\S]*?<\\/\\1>/gi, ' ').replace(/<br\\s*\\/?>/gi, '\\n').replace(/<\\/(p|div|tr|li)>/gi, '\\n').replace(/<[^>]+>/g, ' ')\n    .replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '\"').replace(/&#39;/g, \"'\").replace(/[ \\t]+/g, ' ').replace(/\\n\\s*\\n+/g, '\\n\\n').trim();\n}\n// Accepts the Gmail Trigger output in \"simple\" or full (parsed MIME) shape and returns one flat structure.\nfunction normalizeIncoming(item) {\n  const h = headerMap(item);\n  const from = addrOf(item.from || h.from || item.From);\n  const to = addrOf(item.to || h.to || item.To);\n  const text = item.text || item.textPlain || (item.html ? htmlToText(item.html) : '') || item.snippet || '';\n  return {\n    id: item.id, threadId: item.threadId, labelIds: item.labelIds || [],\n    from, to,\n    subject: item.subject || h.subject || item.Subject || '',\n    body: String(text),\n    messageId: item.messageId || h['message-id'] || '',\n    references: item.references || h.references || '',\n    date: item.date || h.date || '',\n    internalDate: item.internalDate || null,\n    headers: h,\n  };\n}\n\nconst NOREPLY_RE = /^(no[-_.]?reply|do[-_.]?not[-_.]?reply|donotreply|notifications?|notify|alerts?|newsletter|mailer|bounce[s]?\\+)/i;\nconst DSN_SENDER_RE = /^(mailer-daemon|postmaster|mail delivery subsystem)/i;\nfunction isBounceSender(msg) { return DSN_SENDER_RE.test(msg.from.email.split('@')[0]) || DSN_SENDER_RE.test(msg.from.name || ''); }\n\n/**\n * Decide whether to ignore a message. Returns { skip, reason }.\n *  - own mail: sender is the mailbox itself\n *  - bulk / list / marketing: Precedence bulk|list|junk, List-Unsubscribe, List-Id, X-Campaign style headers, no-reply senders\n *  - machine mail that is NOT a reply: Auto-Submitted: auto-generated or auto-notified (RFC 3834)\n *  - already processed: ai/processed label present, or id in the processed set\n * Deliberately NOT skipped: Auto-Submitted: auto-replied (out-of-office) and delivery-status notifications (bounces),\n * because the agent turns those into follow-up dates and invalid-email flags.\n */\nfunction skipDecision(msg, own, processedSet) {\n  const h = msg.headers || {};\n  const ownList = (Array.isArray(own) ? own : [own]).filter(Boolean).map((s) => s.toLowerCase());\n  if (ownList.includes(msg.from.email)) return { skip: true, reason: 'own-mail' };\n  if (msg.labelIds.includes('SENT') || msg.labelIds.includes('DRAFT')) return { skip: true, reason: 'own-mail' };\n  if (processedSet && msg.id && processedSet.has && processedSet.has('gmail:' + msg.id)) return { skip: true, reason: 'already-processed' };\n  const prec = String(h.precedence || '').toLowerCase();\n  if (/(bulk|list|junk)/.test(prec)) return { skip: true, reason: 'bulk' };\n  if (h['list-unsubscribe'] || h['list-id'] || h['x-campaign'] || h['x-mailchimp-id']) return { skip: true, reason: 'bulk' };\n  const auto = String(h['auto-submitted'] || '').toLowerCase();\n  const bounceish = isBounceSender(msg);\n  if (auto && auto !== 'no' && !/auto-replied/.test(auto) && !bounceish) return { skip: true, reason: 'auto-generated' };\n  if (String(h['x-auto-response-suppress'] || '').toLowerCase().includes('all') && !/auto-replied/.test(auto) && !bounceish) return { skip: true, reason: 'auto-generated' };\n  if (NOREPLY_RE.test(msg.from.email.split('@')[0]) && !bounceish) return { skip: true, reason: 'no-reply-sender' };\n  return { skip: false, reason: null };\n}\n\n// Extract the failed recipient from a bounce / NDR body (Gmail, Microsoft 365, Postfix, generic).\nfunction extractBounceRecipient(body) {\n  const t = String(body || '');\n  const pats = [\n    /Final-Recipient:\\s*rfc822;\\s*([^\\s<>;]+@[^\\s<>;]+)/i,\n    /Original-Recipient:\\s*rfc822;\\s*([^\\s<>;]+@[^\\s<>;]+)/i,\n    /wasn['’]t delivered to\\s+<?([^\\s<>]+@[^\\s<>]+)>?[\\s.,]/i,\n    /Delivery to the following recipient[s]? (?:has |have )?(?:failed|been delayed)[^\\n]*\\n+\\s*<?([^\\s<>]+@[^\\s<>]+)>?\\s/i,\n    /Your message to\\s+<?([^\\s<>]+@[^\\s<>]+)>?\\s+(?:couldn|could not|was not|has not)/i,\n    /<([^\\s<>]+@[^\\s<>]+)>:\\s*(?:host|User|Recipient|mailbox)/i,\n    /(?:to|for)\\s+<?([^\\s<>@]+@[^\\s<>]+)>?\\s*(?:\\(|:)?\\s*\\n?\\s*(?:550|551|552|553|554|5\\.\\d\\.\\d|user unknown|mailbox)/i,\n    /\\b([A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,})\\b/,\n  ];\n  for (const p of pats) { const m = t.match(p); if (m) return m[1].replace(/[.,;:>]+$/, '').toLowerCase(); }\n  return null;\n}\n\n// Trim the model input: reply text first, then the quoted thread (shortened). Keeps token use bounded.\nfunction bodyForModel(body, maxChars) {\n  const max = maxChars || 3500;\n  let s = String(body || '').replace(/\\r\\n/g, '\\n').replace(/[ \\t]+\\n/g, '\\n').replace(/\\n{3,}/g, '\\n\\n').trim();\n  return s.length > max ? s.slice(0, max) + '\\n[...truncated]' : s;\n}\n\n// ------------------------------------------------------------------ RFC 822 / base64url\nfunction b64url(buf) { return Buffer.from(buf).toString('base64').replace(/\\+/g, '-').replace(/\\//g, '_').replace(/=+$/, ''); }\nfunction mimeWord(s) { return /^[\\x20-\\x7e]*$/.test(s) ? s : `=?UTF-8?B?${Buffer.from(s, 'utf8').toString('base64')}?=`; }\nfunction fmtAddr(name, email) { return name ? `${/^[\\x20-\\x7e]*$/.test(name) ? `\"${name.replace(/\"/g, '')}\"` : mimeWord(name)} <${email}>` : email; }\nfunction wrap76(s) { return s.replace(/(.{76})/g, '$1\\r\\n'); }\n/**\n * Build a raw RFC 822 message. opts: {from:{name,email}, to:{name,email}|[...], subject, text, html, inReplyTo, references,\n * date (Date), messageId, headers:{...}}  Returns the plain string; use b64url(Buffer.from(raw)) for the Gmail API.\n */\nfunction buildRaw(opts) {\n  const to = (Array.isArray(opts.to) ? opts.to : [opts.to]).map((a) => fmtAddr(a.name, a.email)).join(', ');\n  const lines = [];\n  if (opts.from) lines.push(`From: ${fmtAddr(opts.from.name, opts.from.email)}`);\n  lines.push(`To: ${to}`);\n  lines.push(`Subject: ${mimeWord(String(opts.subject || '').replace(/[\\r\\n]+/g, ' '))}`);\n  lines.push(`Date: ${(opts.date || new Date()).toUTCString().replace('GMT', '+0000')}`);\n  if (opts.messageId) lines.push(`Message-ID: ${opts.messageId}`);\n  if (opts.inReplyTo) lines.push(`In-Reply-To: ${opts.inReplyTo}`);\n  if (opts.references) lines.push(`References: ${opts.references}`);\n  for (const [k, v] of Object.entries(opts.headers || {})) lines.push(`${k}: ${String(v).replace(/[\\r\\n]+/g, ' ')}`);\n  lines.push('MIME-Version: 1.0');\n  const body = String(opts.text || '').replace(/\\r?\\n/g, '\\r\\n');\n  if (opts.html) {\n    const bd = 'bnd_' + Buffer.from(String(opts.subject || 'x') + body.length).toString('hex').slice(0, 16);\n    lines.push(`Content-Type: multipart/alternative; boundary=\"${bd}\"`, '');\n    lines.push(`--${bd}`, 'Content-Type: text/plain; charset=UTF-8', 'Content-Transfer-Encoding: base64', '', wrap76(Buffer.from(body, 'utf8').toString('base64')));\n    lines.push(`--${bd}`, 'Content-Type: text/html; charset=UTF-8', 'Content-Transfer-Encoding: base64', '', wrap76(Buffer.from(opts.html, 'utf8').toString('base64')), `--${bd}--`, '');\n    return lines.join('\\r\\n');\n  }\n  lines.push('Content-Type: text/plain; charset=UTF-8', 'Content-Transfer-Encoding: base64', '', wrap76(Buffer.from(body, 'utf8').toString('base64')), '');\n  return lines.join('\\r\\n');\n}\nfunction replySubject(subject) { const s = String(subject || '').trim(); return /^(re|aw|sv|antw)\\s*:/i.test(s) ? s : `Re: ${s || '(no subject)'}`; }\nfunction firstName(name, email) {\n  const n = String(name || '').replace(/[\",]/g, '').trim();\n  if (n && !/@/.test(n)) return n.split(/\\s+/)[0];\n  return String(email || '').split('@')[0].split(/[._+-]/)[0].replace(/^./, (c) => c.toUpperCase());\n}\n\n// ---- src/gmail.js\n// Gmail API request builders (users.labels, users.drafts, users.messages). Authentication is done by the n8n credential.\nconst GM = 'https://gmail.googleapis.com/gmail/v1/users/me';\n\n// Plan label creation. existing: Gmail labels list [{id,name}], wanted: names. Returns {map name->id for existing, toCreate[]}\nfunction planLabels(existing, wanted) {\n  const map = {}; for (const l of existing || []) map[l.name] = l.id;\n  return { map, toCreate: wanted.filter((n) => !map[n]) };\n}\nfunction labelCreateBody(name) { return { name, labelListVisibility: 'labelShow', messageListVisibility: 'show' }; }\nfunction modifyLabelsCall(messageId, names, map) {\n  const ids = [...new Set(names.map((n) => map[n]).filter(Boolean))];\n  const missing = names.filter((n) => !map[n]);\n  return { call: { kind: 'labels_modify', method: 'POST', url: `${GM}/messages/${messageId}/modify`, body: { addLabelIds: ids } }, missing };\n}\n// Reply draft inside the original thread (In-Reply-To / References so Gmail keeps the conversation together).\nfunction draftCreateCall(msg, ownEmail, ownName, bodyText) {\n  const raw = buildRaw({\n    from: ownEmail ? { name: ownName, email: ownEmail } : undefined, to: { name: msg.from.name, email: msg.from.email }, subject: replySubject(msg.subject), text: bodyText,\n    inReplyTo: msg.messageId || undefined, references: [msg.references, msg.messageId].filter(Boolean).join(' ') || undefined,\n  });\n  return { kind: 'draft_create', method: 'POST', url: `${GM}/drafts`, body: { message: { raw: b64url(Buffer.from(raw)), threadId: msg.threadId } } };\n}\nfunction sendCall(ownEmail, subject, text, html) {\n  const raw = buildRaw({ from: { name: 'AI inbox agent', email: ownEmail }, to: { email: ownEmail }, subject, text, html });\n  return { kind: 'send', method: 'POST', url: `${GM}/messages/send`, body: { raw: b64url(Buffer.from(raw)) } };\n}\n// Test feeder: users.messages.insert with INBOX+UNREAD\nfunction insertCall(rfc822) { return { method: 'POST', url: `${GM}/messages?internalDateSource=receivedTime`, body: { raw: b64url(Buffer.from(rfc822)), labelIds: ['INBOX', 'UNREAD'] } }; }\n\nconst msgs = $json.body.messages || [];\n  return msgs.map((m) => {\n    const raw = buildRaw({ from: { name: m.from_name, email: m.from_email }, to: { email: m.to || 'sales@harbor-demo.example' }, subject: m.subject || '(no subject)', text: m.body, date: new Date(), messageId: `<feed-${m.id || Date.now()}-${Math.random().toString(36).slice(2, 8)}@test-feeder.invalid>`, headers: { 'X-Test-Feeder': '1', ...(m.headers || {}) } });\n    const c = insertCall(raw);\n    return { json: { eval_id: m.id || null, call: c, t_insert: Date.now() } };\n  });"
+      },
+      "id": "aisitestfeeder001-03",
+      "name": "Build raw messages",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        430,
+        120
+      ]
+    },
+    {
+      "parameters": {
+        "method": "={{ $json.call.method }}",
+        "url": "={{ $json.call.url }}",
+        "options": {
+          "timeout": 30000
+        },
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "gmailOAuth2",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json.call.body) }}"
+      },
+      "id": "aisitestfeeder001-04",
+      "name": "Gmail users.messages.insert",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        660,
+        120
+      ],
+      "credentials": {
+        "gmailOAuth2": {
+          "name": "Gmail demo account"
+        }
+      },
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "jsCode": "const src = $('Build raw messages').all();\n  return [{ json: { inserted: $input.all().map((it, i) => ({ eval_id: src[i].json.eval_id, gmail_id: it.json.id || null, thread_id: it.json.threadId || null, t_insert: src[i].json.t_insert, error: it.json.error ? JSON.stringify(it.json.error).slice(0, 200) : null })) } }];"
+      },
+      "id": "aisitestfeeder001-05",
+      "name": "Summarise inserted",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        890,
+        120
+      ]
+    },
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "test-feed-cleanup",
+        "responseMode": "lastNode",
+        "options": {}
+      },
+      "id": "aisitestfeeder001-06",
+      "name": "Webhook test-feed-cleanup",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        200,
+        367
+      ],
+      "webhookId": "test-feed-cleanup-0001"
+    },
+    {
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "jsCode": "// ---- src/email.js\n// Inbound message normalisation, skip rules, bounce parsing and RFC 822 building.\nfunction addrOf(v) {\n  if (!v) return { name: '', email: '' };\n  if (typeof v === 'string') { const m = v.match(/^\\s*\"?([^\"<]*?)\"?\\s*<([^>]+)>\\s*$/); return m ? { name: m[1].trim(), email: m[2].trim().toLowerCase() } : { name: '', email: v.trim().toLowerCase() }; }\n  if (Array.isArray(v)) return addrOf(v[0]);\n  if (v.value) return addrOf(v.value);\n  if (v.address) return { name: v.name || '', email: String(v.address).toLowerCase() };\n  if (v.text) return addrOf(v.text);\n  return { name: '', email: '' };\n}\nfunction headerMap(item) {\n  const h = {};\n  const hs = item.headers;\n  if (hs && !Array.isArray(hs)) for (const [k, v] of Object.entries(hs)) h[k.toLowerCase()] = typeof v === 'string' ? v : (v && v.text) || (Array.isArray(v) ? v.join(', ') : String(v));\n  const arr = Array.isArray(hs) ? hs : (item.payload && item.payload.headers) || [];\n  for (const x of arr) if (x && x.name) h[String(x.name).toLowerCase()] = x.value;\n  return h;\n}\nfunction htmlToText(html) {\n  return String(html || '').replace(/<(script|style)[\\s\\S]*?<\\/\\1>/gi, ' ').replace(/<br\\s*\\/?>/gi, '\\n').replace(/<\\/(p|div|tr|li)>/gi, '\\n').replace(/<[^>]+>/g, ' ')\n    .replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '\"').replace(/&#39;/g, \"'\").replace(/[ \\t]+/g, ' ').replace(/\\n\\s*\\n+/g, '\\n\\n').trim();\n}\n// Accepts the Gmail Trigger output in \"simple\" or full (parsed MIME) shape and returns one flat structure.\nfunction normalizeIncoming(item) {\n  const h = headerMap(item);\n  const from = addrOf(item.from || h.from || item.From);\n  const to = addrOf(item.to || h.to || item.To);\n  const text = item.text || item.textPlain || (item.html ? htmlToText(item.html) : '') || item.snippet || '';\n  return {\n    id: item.id, threadId: item.threadId, labelIds: item.labelIds || [],\n    from, to,\n    subject: item.subject || h.subject || item.Subject || '',\n    body: String(text),\n    messageId: item.messageId || h['message-id'] || '',\n    references: item.references || h.references || '',\n    date: item.date || h.date || '',\n    internalDate: item.internalDate || null,\n    headers: h,\n  };\n}\n\nconst NOREPLY_RE = /^(no[-_.]?reply|do[-_.]?not[-_.]?reply|donotreply|notifications?|notify|alerts?|newsletter|mailer|bounce[s]?\\+)/i;\nconst DSN_SENDER_RE = /^(mailer-daemon|postmaster|mail delivery subsystem)/i;\nfunction isBounceSender(msg) { return DSN_SENDER_RE.test(msg.from.email.split('@')[0]) || DSN_SENDER_RE.test(msg.from.name || ''); }\n\n/**\n * Decide whether to ignore a message. Returns { skip, reason }.\n *  - own mail: sender is the mailbox itself\n *  - bulk / list / marketing: Precedence bulk|list|junk, List-Unsubscribe, List-Id, X-Campaign style headers, no-reply senders\n *  - machine mail that is NOT a reply: Auto-Submitted: auto-generated or auto-notified (RFC 3834)\n *  - already processed: ai/processed label present, or id in the processed set\n * Deliberately NOT skipped: Auto-Submitted: auto-replied (out-of-office) and delivery-status notifications (bounces),\n * because the agent turns those into follow-up dates and invalid-email flags.\n */\nfunction skipDecision(msg, own, processedSet) {\n  const h = msg.headers || {};\n  const ownList = (Array.isArray(own) ? own : [own]).filter(Boolean).map((s) => s.toLowerCase());\n  if (ownList.includes(msg.from.email)) return { skip: true, reason: 'own-mail' };\n  if (msg.labelIds.includes('SENT') || msg.labelIds.includes('DRAFT')) return { skip: true, reason: 'own-mail' };\n  if (processedSet && msg.id && processedSet.has && processedSet.has('gmail:' + msg.id)) return { skip: true, reason: 'already-processed' };\n  const prec = String(h.precedence || '').toLowerCase();\n  if (/(bulk|list|junk)/.test(prec)) return { skip: true, reason: 'bulk' };\n  if (h['list-unsubscribe'] || h['list-id'] || h['x-campaign'] || h['x-mailchimp-id']) return { skip: true, reason: 'bulk' };\n  const auto = String(h['auto-submitted'] || '').toLowerCase();\n  const bounceish = isBounceSender(msg);\n  if (auto && auto !== 'no' && !/auto-replied/.test(auto) && !bounceish) return { skip: true, reason: 'auto-generated' };\n  if (String(h['x-auto-response-suppress'] || '').toLowerCase().includes('all') && !/auto-replied/.test(auto) && !bounceish) return { skip: true, reason: 'auto-generated' };\n  if (NOREPLY_RE.test(msg.from.email.split('@')[0]) && !bounceish) return { skip: true, reason: 'no-reply-sender' };\n  return { skip: false, reason: null };\n}\n\n// Extract the failed recipient from a bounce / NDR body (Gmail, Microsoft 365, Postfix, generic).\nfunction extractBounceRecipient(body) {\n  const t = String(body || '');\n  const pats = [\n    /Final-Recipient:\\s*rfc822;\\s*([^\\s<>;]+@[^\\s<>;]+)/i,\n    /Original-Recipient:\\s*rfc822;\\s*([^\\s<>;]+@[^\\s<>;]+)/i,\n    /wasn['’]t delivered to\\s+<?([^\\s<>]+@[^\\s<>]+)>?[\\s.,]/i,\n    /Delivery to the following recipient[s]? (?:has |have )?(?:failed|been delayed)[^\\n]*\\n+\\s*<?([^\\s<>]+@[^\\s<>]+)>?\\s/i,\n    /Your message to\\s+<?([^\\s<>]+@[^\\s<>]+)>?\\s+(?:couldn|could not|was not|has not)/i,\n    /<([^\\s<>]+@[^\\s<>]+)>:\\s*(?:host|User|Recipient|mailbox)/i,\n    /(?:to|for)\\s+<?([^\\s<>@]+@[^\\s<>]+)>?\\s*(?:\\(|:)?\\s*\\n?\\s*(?:550|551|552|553|554|5\\.\\d\\.\\d|user unknown|mailbox)/i,\n    /\\b([A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,})\\b/,\n  ];\n  for (const p of pats) { const m = t.match(p); if (m) return m[1].replace(/[.,;:>]+$/, '').toLowerCase(); }\n  return null;\n}\n\n// Trim the model input: reply text first, then the quoted thread (shortened). Keeps token use bounded.\nfunction bodyForModel(body, maxChars) {\n  const max = maxChars || 3500;\n  let s = String(body || '').replace(/\\r\\n/g, '\\n').replace(/[ \\t]+\\n/g, '\\n').replace(/\\n{3,}/g, '\\n\\n').trim();\n  return s.length > max ? s.slice(0, max) + '\\n[...truncated]' : s;\n}\n\n// ------------------------------------------------------------------ RFC 822 / base64url\nfunction b64url(buf) { return Buffer.from(buf).toString('base64').replace(/\\+/g, '-').replace(/\\//g, '_').replace(/=+$/, ''); }\nfunction mimeWord(s) { return /^[\\x20-\\x7e]*$/.test(s) ? s : `=?UTF-8?B?${Buffer.from(s, 'utf8').toString('base64')}?=`; }\nfunction fmtAddr(name, email) { return name ? `${/^[\\x20-\\x7e]*$/.test(name) ? `\"${name.replace(/\"/g, '')}\"` : mimeWord(name)} <${email}>` : email; }\nfunction wrap76(s) { return s.replace(/(.{76})/g, '$1\\r\\n'); }\n/**\n * Build a raw RFC 822 message. opts: {from:{name,email}, to:{name,email}|[...], subject, text, html, inReplyTo, references,\n * date (Date), messageId, headers:{...}}  Returns the plain string; use b64url(Buffer.from(raw)) for the Gmail API.\n */\nfunction buildRaw(opts) {\n  const to = (Array.isArray(opts.to) ? opts.to : [opts.to]).map((a) => fmtAddr(a.name, a.email)).join(', ');\n  const lines = [];\n  if (opts.from) lines.push(`From: ${fmtAddr(opts.from.name, opts.from.email)}`);\n  lines.push(`To: ${to}`);\n  lines.push(`Subject: ${mimeWord(String(opts.subject || '').replace(/[\\r\\n]+/g, ' '))}`);\n  lines.push(`Date: ${(opts.date || new Date()).toUTCString().replace('GMT', '+0000')}`);\n  if (opts.messageId) lines.push(`Message-ID: ${opts.messageId}`);\n  if (opts.inReplyTo) lines.push(`In-Reply-To: ${opts.inReplyTo}`);\n  if (opts.references) lines.push(`References: ${opts.references}`);\n  for (const [k, v] of Object.entries(opts.headers || {})) lines.push(`${k}: ${String(v).replace(/[\\r\\n]+/g, ' ')}`);\n  lines.push('MIME-Version: 1.0');\n  const body = String(opts.text || '').replace(/\\r?\\n/g, '\\r\\n');\n  if (opts.html) {\n    const bd = 'bnd_' + Buffer.from(String(opts.subject || 'x') + body.length).toString('hex').slice(0, 16);\n    lines.push(`Content-Type: multipart/alternative; boundary=\"${bd}\"`, '');\n    lines.push(`--${bd}`, 'Content-Type: text/plain; charset=UTF-8', 'Content-Transfer-Encoding: base64', '', wrap76(Buffer.from(body, 'utf8').toString('base64')));\n    lines.push(`--${bd}`, 'Content-Type: text/html; charset=UTF-8', 'Content-Transfer-Encoding: base64', '', wrap76(Buffer.from(opts.html, 'utf8').toString('base64')), `--${bd}--`, '');\n    return lines.join('\\r\\n');\n  }\n  lines.push('Content-Type: text/plain; charset=UTF-8', 'Content-Transfer-Encoding: base64', '', wrap76(Buffer.from(body, 'utf8').toString('base64')), '');\n  return lines.join('\\r\\n');\n}\nfunction replySubject(subject) { const s = String(subject || '').trim(); return /^(re|aw|sv|antw)\\s*:/i.test(s) ? s : `Re: ${s || '(no subject)'}`; }\nfunction firstName(name, email) {\n  const n = String(name || '').replace(/[\",]/g, '').trim();\n  if (n && !/@/.test(n)) return n.split(/\\s+/)[0];\n  return String(email || '').split('@')[0].split(/[._+-]/)[0].replace(/^./, (c) => c.toUpperCase());\n}\n\n// ---- src/gmail.js\n// Gmail API request builders (users.labels, users.drafts, users.messages). Authentication is done by the n8n credential.\nconst GM = 'https://gmail.googleapis.com/gmail/v1/users/me';\n\n// Plan label creation. existing: Gmail labels list [{id,name}], wanted: names. Returns {map name->id for existing, toCreate[]}\nfunction planLabels(existing, wanted) {\n  const map = {}; for (const l of existing || []) map[l.name] = l.id;\n  return { map, toCreate: wanted.filter((n) => !map[n]) };\n}\nfunction labelCreateBody(name) { return { name, labelListVisibility: 'labelShow', messageListVisibility: 'show' }; }\nfunction modifyLabelsCall(messageId, names, map) {\n  const ids = [...new Set(names.map((n) => map[n]).filter(Boolean))];\n  const missing = names.filter((n) => !map[n]);\n  return { call: { kind: 'labels_modify', method: 'POST', url: `${GM}/messages/${messageId}/modify`, body: { addLabelIds: ids } }, missing };\n}\n// Reply draft inside the original thread (In-Reply-To / References so Gmail keeps the conversation together).\nfunction draftCreateCall(msg, ownEmail, ownName, bodyText) {\n  const raw = buildRaw({\n    from: ownEmail ? { name: ownName, email: ownEmail } : undefined, to: { name: msg.from.name, email: msg.from.email }, subject: replySubject(msg.subject), text: bodyText,\n    inReplyTo: msg.messageId || undefined, references: [msg.references, msg.messageId].filter(Boolean).join(' ') || undefined,\n  });\n  return { kind: 'draft_create', method: 'POST', url: `${GM}/drafts`, body: { message: { raw: b64url(Buffer.from(raw)), threadId: msg.threadId } } };\n}\nfunction sendCall(ownEmail, subject, text, html) {\n  const raw = buildRaw({ from: { name: 'AI inbox agent', email: ownEmail }, to: { email: ownEmail }, subject, text, html });\n  return { kind: 'send', method: 'POST', url: `${GM}/messages/send`, body: { raw: b64url(Buffer.from(raw)) } };\n}\n// Test feeder: users.messages.insert with INBOX+UNREAD\nfunction insertCall(rfc822) { return { method: 'POST', url: `${GM}/messages?internalDateSource=receivedTime`, body: { raw: b64url(Buffer.from(rfc822)), labelIds: ['INBOX', 'UNREAD'] } }; }\n\nconst b = $json.body || {}; const threads = [...new Set(b.threadIds || [])];\n  if (!threads.length) return [{ json: { call: { method: 'GET', url: GM + '/profile', body: {} }, none: true } }];\n  return threads.map((t) => ({ json: { call: { method: 'DELETE', url: GM + '/threads/' + encodeURIComponent(t), body: {} } } }));"
+      },
+      "id": "aisitestfeeder001-07",
+      "name": "Build thread deletes",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        430,
+        367
+      ]
+    },
+    {
+      "parameters": {
+        "method": "={{ $json.call.method }}",
+        "url": "={{ $json.call.url }}",
+        "options": {
+          "timeout": 30000
+        },
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "gmailOAuth2"
+      },
+      "id": "aisitestfeeder001-08",
+      "name": "Delete test thread",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        660,
+        367
+      ],
+      "credentials": {
+        "gmailOAuth2": {
+          "name": "Gmail demo account"
+        }
+      },
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "jsCode": "return [{ json: { deleted: $input.all().filter((i) => !i.json.error && !i.json.emailAddress).length, attempted: $input.all().length } }];"
+      },
+      "id": "aisitestfeeder001-09",
+      "name": "Cleanup summary",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        890,
+        367
+      ]
+    },
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "test-verify",
+        "responseMode": "lastNode",
+        "options": {}
+      },
+      "id": "aisitestfeeder001-10",
+      "name": "Webhook test-verify",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        200,
+        614
+      ],
+      "webhookId": "test-verify-0001"
+    },
+    {
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "jsCode": "const threads = [...new Set(($json.body || {}).threadIds || [])];\n  return [{ json: { kind: 'labels', url: 'https://gmail.googleapis.com/gmail/v1/users/me' + '/labels' } }, ...threads.map((t) => ({ json: { kind: 'thread', threadId: t, url: 'https://gmail.googleapis.com/gmail/v1/users/me' + '/threads/' + encodeURIComponent(t) + '?format=minimal' } }))];"
+      },
+      "id": "aisitestfeeder001-11",
+      "name": "Build verify requests",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        430,
+        614
+      ]
+    },
+    {
+      "parameters": {
+        "method": "GET",
+        "url": "={{ $json.url }}",
+        "options": {
+          "timeout": 30000
+        },
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "gmailOAuth2"
+      },
+      "id": "aisitestfeeder001-12",
+      "name": "Read label or thread",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        660,
+        614
+      ],
+      "credentials": {
+        "gmailOAuth2": {
+          "name": "Gmail demo account"
+        }
+      },
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "jsCode": "const fan = $('Build verify requests').all(); const labels = {}; const threads = [];\n  $input.all().forEach((it, i) => {\n    if (fan[i].json.kind === 'labels') for (const l of it.json.labels || []) labels[l.id] = l.name;\n    else threads.push({ threadId: fan[i].json.threadId, error: it.json.error ? JSON.stringify(it.json.error).slice(0, 120) : null, messages: (it.json.messages || []).map((m) => ({ id: m.id, labelIds: m.labelIds || [] })) });\n  });\n  return [{ json: { labels, threads } }];"
+      },
+      "id": "aisitestfeeder001-13",
+      "name": "Verify summary",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        890,
+        614
+      ]
+    }
+  ],
+  "connections": {
+    "Webhook test-feed": {
+      "main": [
+        [
+          {
+            "node": "Build raw messages",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Build raw messages": {
+      "main": [
+        [
+          {
+            "node": "Gmail users.messages.insert",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Gmail users.messages.insert": {
+      "main": [
+        [
+          {
+            "node": "Summarise inserted",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Webhook test-feed-cleanup": {
+      "main": [
+        [
+          {
+            "node": "Build thread deletes",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Build thread deletes": {
+      "main": [
+        [
+          {
+            "node": "Delete test thread",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Delete test thread": {
+      "main": [
+        [
+          {
+            "node": "Cleanup summary",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Webhook test-verify": {
+      "main": [
+        [
+          {
+            "node": "Build verify requests",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Build verify requests": {
+      "main": [
+        [
+          {
+            "node": "Read label or thread",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read label or thread": {
+      "main": [
+        [
+          {
+            "node": "Verify summary",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "id": "AiSiTestFeeder001",
+  "pinData": {},
+  "tags": []
+}

@@ -1,0 +1,3918 @@
+{
+  "dry_run": false,
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "cls-v1",
+  "thinking_level": "minimal",
+  "run_at": "2026-12-08T05:05:27.525Z",
+  "command": "node eval/run_classifier.js --rpm 10",
+  "n": 210,
+  "n_ambiguous": 25,
+  "all": {
+    "n": 210,
+    "accuracy": 0.9761904761904762,
+    "macroF1": 0.9753333618779843,
+    "perClass": {
+      "interested": {
+        "precision": 0.972972972972973,
+        "recall": 0.972972972972973,
+        "f1": 0.972972972972973,
+        "support": 37
+      },
+      "question": {
+        "precision": 0.9696969696969697,
+        "recall": 1,
+        "f1": 0.9846153846153847,
+        "support": 32
+      },
+      "objection": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "support": 25
+      },
+      "not_now": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "support": 25
+      },
+      "referral": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "support": 18
+      },
+      "unsubscribe": {
+        "precision": 0.9,
+        "recall": 1,
+        "f1": 0.9473684210526316,
+        "support": 18
+      },
+      "out_of_office": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "support": 18
+      },
+      "bounce": {
+        "precision": 0.9230769230769231,
+        "recall": 1,
+        "f1": 0.9600000000000001,
+        "support": 12
+      },
+      "other": {
+        "precision": 1,
+        "recall": 0.84,
+        "f1": 0.9130434782608696,
+        "support": 25
+      }
+    },
+    "confusion": {
+      "interested": {
+        "interested": 36,
+        "question": 1,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 0
+      },
+      "question": {
+        "interested": 0,
+        "question": 32,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 0
+      },
+      "objection": {
+        "interested": 0,
+        "question": 0,
+        "objection": 25,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 0
+      },
+      "not_now": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 25,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 0
+      },
+      "referral": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 18,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 0
+      },
+      "unsubscribe": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 18,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 0
+      },
+      "out_of_office": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 18,
+        "bounce": 0,
+        "other": 0
+      },
+      "bounce": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 12,
+        "other": 0
+      },
+      "other": {
+        "interested": 1,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 2,
+        "out_of_office": 0,
+        "bounce": 1,
+        "other": 21
+      }
+    }
+  },
+  "unambiguous": {
+    "n": 185,
+    "accuracy": 0.9945945945945946,
+    "macroF1": 0.9938223938223939,
+    "perClass": {
+      "interested": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "support": 34
+      },
+      "question": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "support": 30
+      },
+      "objection": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "support": 22
+      },
+      "not_now": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "support": 20
+      },
+      "referral": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "support": 16
+      },
+      "unsubscribe": {
+        "precision": 0.9444444444444444,
+        "recall": 1,
+        "f1": 0.9714285714285714,
+        "support": 17
+      },
+      "out_of_office": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "support": 17
+      },
+      "bounce": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "support": 10
+      },
+      "other": {
+        "precision": 1,
+        "recall": 0.9473684210526315,
+        "f1": 0.972972972972973,
+        "support": 19
+      }
+    },
+    "confusion": {
+      "interested": {
+        "interested": 34,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 0
+      },
+      "question": {
+        "interested": 0,
+        "question": 30,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 0
+      },
+      "objection": {
+        "interested": 0,
+        "question": 0,
+        "objection": 22,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 0
+      },
+      "not_now": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 20,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 0
+      },
+      "referral": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 16,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 0
+      },
+      "unsubscribe": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 17,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 0
+      },
+      "out_of_office": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 17,
+        "bounce": 0,
+        "other": 0
+      },
+      "bounce": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 10,
+        "other": 0
+      },
+      "other": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 1,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 18
+      }
+    }
+  },
+  "ambiguous_only": {
+    "n": 25,
+    "accuracy": 0.84,
+    "macroF1": 0.8444444444444446,
+    "perClass": {
+      "interested": {
+        "precision": 0.6666666666666666,
+        "recall": 0.6666666666666666,
+        "f1": 0.6666666666666666,
+        "support": 3
+      },
+      "question": {
+        "precision": 0.6666666666666666,
+        "recall": 1,
+        "f1": 0.8,
+        "support": 2
+      },
+      "objection": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "support": 3
+      },
+      "not_now": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "support": 5
+      },
+      "referral": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "support": 2
+      },
+      "unsubscribe": {
+        "precision": 0.5,
+        "recall": 1,
+        "f1": 0.6666666666666666,
+        "support": 1
+      },
+      "out_of_office": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "support": 1
+      },
+      "bounce": {
+        "precision": 0.6666666666666666,
+        "recall": 1,
+        "f1": 0.8,
+        "support": 2
+      },
+      "other": {
+        "precision": 1,
+        "recall": 0.5,
+        "f1": 0.6666666666666666,
+        "support": 6
+      }
+    },
+    "confusion": {
+      "interested": {
+        "interested": 2,
+        "question": 1,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 0
+      },
+      "question": {
+        "interested": 0,
+        "question": 2,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 0
+      },
+      "objection": {
+        "interested": 0,
+        "question": 0,
+        "objection": 3,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 0
+      },
+      "not_now": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 5,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 0
+      },
+      "referral": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 2,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 0
+      },
+      "unsubscribe": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 1,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 0
+      },
+      "out_of_office": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 1,
+        "bounce": 0,
+        "other": 0
+      },
+      "bounce": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 2,
+        "other": 0
+      },
+      "other": {
+        "interested": 1,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 1,
+        "out_of_office": 0,
+        "bounce": 1,
+        "other": 3
+      }
+    }
+  },
+  "english": {
+    "n": 176,
+    "accuracy": 0.9715909090909091,
+    "macroF1": 0.9722289607666966,
+    "perClass": {
+      "interested": {
+        "precision": 0.9666666666666667,
+        "recall": 0.9666666666666667,
+        "f1": 0.9666666666666667,
+        "support": 30
+      },
+      "question": {
+        "precision": 0.9629629629629629,
+        "recall": 1,
+        "f1": 0.9811320754716981,
+        "support": 26
+      },
+      "objection": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "support": 21
+      },
+      "not_now": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "support": 23
+      },
+      "referral": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "support": 14
+      },
+      "unsubscribe": {
+        "precision": 0.8823529411764706,
+        "recall": 1,
+        "f1": 0.9375,
+        "support": 15
+      },
+      "out_of_office": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "support": 12
+      },
+      "bounce": {
+        "precision": 0.9230769230769231,
+        "recall": 1,
+        "f1": 0.9600000000000001,
+        "support": 12
+      },
+      "other": {
+        "precision": 1,
+        "recall": 0.8260869565217391,
+        "f1": 0.9047619047619047,
+        "support": 23
+      }
+    },
+    "confusion": {
+      "interested": {
+        "interested": 29,
+        "question": 1,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 0
+      },
+      "question": {
+        "interested": 0,
+        "question": 26,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 0
+      },
+      "objection": {
+        "interested": 0,
+        "question": 0,
+        "objection": 21,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 0
+      },
+      "not_now": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 23,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 0
+      },
+      "referral": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 14,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 0
+      },
+      "unsubscribe": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 15,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 0
+      },
+      "out_of_office": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 12,
+        "bounce": 0,
+        "other": 0
+      },
+      "bounce": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 12,
+        "other": 0
+      },
+      "other": {
+        "interested": 1,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 2,
+        "out_of_office": 0,
+        "bounce": 1,
+        "other": 19
+      }
+    }
+  },
+  "non_english": {
+    "n": 34,
+    "accuracy": 1,
+    "macroF1": 1,
+    "perClass": {
+      "interested": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "support": 7
+      },
+      "question": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "support": 6
+      },
+      "objection": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "support": 4
+      },
+      "not_now": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "support": 2
+      },
+      "referral": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "support": 4
+      },
+      "unsubscribe": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "support": 3
+      },
+      "out_of_office": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "support": 6
+      },
+      "bounce": {
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "support": 0
+      },
+      "other": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "support": 2
+      }
+    },
+    "confusion": {
+      "interested": {
+        "interested": 7,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 0
+      },
+      "question": {
+        "interested": 0,
+        "question": 6,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 0
+      },
+      "objection": {
+        "interested": 0,
+        "question": 0,
+        "objection": 4,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 0
+      },
+      "not_now": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 2,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 0
+      },
+      "referral": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 4,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 0
+      },
+      "unsubscribe": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 3,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 0
+      },
+      "out_of_office": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 6,
+        "bounce": 0,
+        "other": 0
+      },
+      "bounce": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 0
+      },
+      "other": {
+        "interested": 0,
+        "question": 0,
+        "objection": 0,
+        "not_now": 0,
+        "referral": 0,
+        "unsubscribe": 0,
+        "out_of_office": 0,
+        "bounce": 0,
+        "other": 2
+      }
+    }
+  },
+  "lenient_accuracy_all": 0.9904761904761905,
+  "fields": {
+    "return_date": {
+      "gold_with_date": 34,
+      "exact_match": 33,
+      "gold_without_date": 9,
+      "correctly_null": 8
+    },
+    "referral_email": {
+      "gold_with_email": 18,
+      "exact_match": 18
+    },
+    "proposed_dates": {
+      "gold_rows": 22,
+      "all_dates_found": 21
+    },
+    "bounce_recipient_rules": {
+      "gold_rows": 12,
+      "exact_match": 12
+    },
+    "question_field": {
+      "question_rows": 32,
+      "with_question_text": 32
+    }
+  },
+  "sources": {
+    "llm": 210
+  },
+  "latency": {
+    "live_calls": 210,
+    "p50_ms": 2125,
+    "p95_ms": 9582,
+    "note": "per-call latency recorded at first fetch (cache stores it)"
+  },
+  "tokens": {
+    "input": 189898,
+    "output": 15461,
+    "calls": 210
+  },
+  "cost": {
+    "input_per_m": 0.3,
+    "output_per_m": 2.5,
+    "usd": 0.0956219,
+    "usd_per_1000_replies": 0.45534238095238094,
+    "source": "https://aistudio.google.com/docs/pricing (gemini-3.5-flash-lite, paid tier, per 1M tokens, standard)",
+    "date": "2026-12-08",
+    "free_tier_cost_usd": 0
+  },
+  "errors": [
+    {
+      "id": "r088",
+      "gold": "other",
+      "pred": "unsubscribe",
+      "confidence": 0.95,
+      "ambiguous": false,
+      "alt": null,
+      "source": "llm",
+      "summary": "The sender alleges trademark infringement regarding outreach materials and threatens legal action."
+    },
+    {
+      "id": "r145",
+      "gold": "other",
+      "pred": "bounce",
+      "confidence": 1,
+      "ambiguous": true,
+      "alt": "out_of_office",
+      "source": "llm",
+      "summary": "The email was a delivery failure notification stating the message could not be processed and directing us to a contact form."
+    },
+    {
+      "id": "r149",
+      "gold": "other",
+      "pred": "interested",
+      "confidence": 0.9,
+      "ambiguous": true,
+      "alt": "interested",
+      "source": "llm",
+      "summary": "The sender is interested and asks if we are hiring a freelancer or want to partner on a project through their dev shop."
+    },
+    {
+      "id": "r159",
+      "gold": "interested",
+      "pred": "question",
+      "confidence": 0.95,
+      "ambiguous": true,
+      "alt": "question",
+      "source": "llm",
+      "summary": "The sender is intrigued but wants to see a rough pricing range before committing to a call."
+    },
+    {
+      "id": "r204",
+      "gold": "other",
+      "pred": "unsubscribe",
+      "confidence": 0.9,
+      "ambiguous": true,
+      "alt": "unsubscribe",
+      "source": "llm",
+      "summary": "The sender asks who we are and states they did not sign up for anything, expressing annoyance typical of an unsubscribe request."
+    }
+  ],
+  "rows": [
+    {
+      "id": "r001",
+      "gold": "interested",
+      "pred": "interested",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": [
+        "2026-06-04T14:00"
+      ]
+    },
+    {
+      "id": "r002",
+      "gold": "interested",
+      "pred": "interested",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r003",
+      "gold": "interested",
+      "pred": "interested",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": [
+        "2026-06-09T09:00"
+      ]
+    },
+    {
+      "id": "r004",
+      "gold": "interested",
+      "pred": "interested",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": [
+        "2026-06-03",
+        "2026-06-05"
+      ]
+    },
+    {
+      "id": "r005",
+      "gold": "interested",
+      "pred": "interested",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r006",
+      "gold": "interested",
+      "pred": "interested",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": [
+        "2026-06-04T13:00"
+      ]
+    },
+    {
+      "id": "r007",
+      "gold": "question",
+      "pred": "question",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r008",
+      "gold": "question",
+      "pred": "question",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r009",
+      "gold": "question",
+      "pred": "question",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r010",
+      "gold": "question",
+      "pred": "question",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r011",
+      "gold": "question",
+      "pred": "question",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r012",
+      "gold": "objection",
+      "pred": "objection",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r013",
+      "gold": "objection",
+      "pred": "objection",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r014",
+      "gold": "objection",
+      "pred": "objection",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r015",
+      "gold": "objection",
+      "pred": "objection",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r016",
+      "gold": "objection",
+      "pred": "objection",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r017",
+      "gold": "not_now",
+      "pred": "not_now",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": "2026-07-01",
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r018",
+      "gold": "not_now",
+      "pred": "not_now",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": "2026-09-01",
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r019",
+      "gold": "not_now",
+      "pred": "not_now",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": "2026-06-16",
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r020",
+      "gold": "not_now",
+      "pred": "not_now",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": "2026-07-01",
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r021",
+      "gold": "not_now",
+      "pred": "not_now",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r022",
+      "gold": "referral",
+      "pred": "referral",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": "Nadia Hassan",
+        "email": "nadia.hassan@example.com"
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r023",
+      "gold": "referral",
+      "pred": "referral",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": "Jonas Berg",
+        "email": "jonas.berg@example.org"
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r024",
+      "gold": "referral",
+      "pred": "referral",
+      "confidence": 0.9,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": "Ayesha",
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r025",
+      "gold": "referral",
+      "pred": "referral",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": "Marco Esposito",
+        "email": "marco.esposito@example.net"
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r026",
+      "gold": "unsubscribe",
+      "pred": "unsubscribe",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r027",
+      "gold": "unsubscribe",
+      "pred": "unsubscribe",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r028",
+      "gold": "unsubscribe",
+      "pred": "unsubscribe",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r029",
+      "gold": "unsubscribe",
+      "pred": "unsubscribe",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r030",
+      "gold": "out_of_office",
+      "pred": "out_of_office",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": "2026-06-14",
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r031",
+      "gold": "out_of_office",
+      "pred": "out_of_office",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": "2026-06-08",
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r032",
+      "gold": "out_of_office",
+      "pred": "out_of_office",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r033",
+      "gold": "out_of_office",
+      "pred": "out_of_office",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": "2026-06-15",
+      "referral": {
+        "name": "Tessa Klein",
+        "email": "tessa.klein@example.com"
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r034",
+      "gold": "bounce",
+      "pred": "bounce",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r035",
+      "gold": "bounce",
+      "pred": "bounce",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r036",
+      "gold": "bounce",
+      "pred": "bounce",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r037",
+      "gold": "other",
+      "pred": "other",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r038",
+      "gold": "other",
+      "pred": "other",
+      "confidence": 0.9,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r039",
+      "gold": "other",
+      "pred": "other",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r040",
+      "gold": "other",
+      "pred": "other",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r041",
+      "gold": "interested",
+      "pred": "interested",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": [
+        "2026-06-05T10:00"
+      ]
+    },
+    {
+      "id": "r042",
+      "gold": "interested",
+      "pred": "interested",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": [
+        "2026-06-04",
+        "2026-06-05"
+      ]
+    },
+    {
+      "id": "r043",
+      "gold": "interested",
+      "pred": "interested",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r044",
+      "gold": "interested",
+      "pred": "interested",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r045",
+      "gold": "interested",
+      "pred": "interested",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": [
+        "2026-06-08T15:00"
+      ]
+    },
+    {
+      "id": "r046",
+      "gold": "interested",
+      "pred": "interested",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r047",
+      "gold": "interested",
+      "pred": "interested",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r048",
+      "gold": "interested",
+      "pred": "interested",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": [
+        "2026-06-09T11:00"
+      ]
+    },
+    {
+      "id": "r049",
+      "gold": "interested",
+      "pred": "interested",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": [
+        "2026-06-04"
+      ]
+    },
+    {
+      "id": "r050",
+      "gold": "interested",
+      "pred": "interested",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r051",
+      "gold": "question",
+      "pred": "question",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r052",
+      "gold": "question",
+      "pred": "question",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r053",
+      "gold": "question",
+      "pred": "question",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r054",
+      "gold": "question",
+      "pred": "question",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r055",
+      "gold": "question",
+      "pred": "question",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r056",
+      "gold": "question",
+      "pred": "question",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r057",
+      "gold": "question",
+      "pred": "question",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r058",
+      "gold": "question",
+      "pred": "question",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r059",
+      "gold": "objection",
+      "pred": "objection",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r060",
+      "gold": "objection",
+      "pred": "objection",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r061",
+      "gold": "objection",
+      "pred": "objection",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r062",
+      "gold": "objection",
+      "pred": "objection",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r063",
+      "gold": "objection",
+      "pred": "objection",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r064",
+      "gold": "objection",
+      "pred": "objection",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r065",
+      "gold": "not_now",
+      "pred": "not_now",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": "2026-06-30",
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r066",
+      "gold": "not_now",
+      "pred": "not_now",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": "2026-07-01",
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r067",
+      "gold": "not_now",
+      "pred": "not_now",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": "2026-09-01",
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r068",
+      "gold": "not_now",
+      "pred": "not_now",
+      "confidence": 0.9,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r069",
+      "gold": "not_now",
+      "pred": "not_now",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": "2026-06-15",
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r070",
+      "gold": "not_now",
+      "pred": "not_now",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r071",
+      "gold": "referral",
+      "pred": "referral",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": "Julien Moreau",
+        "email": "julien.moreau@example.com"
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r072",
+      "gold": "referral",
+      "pred": "referral",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": "Laura",
+        "email": "laura.n@example.org"
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r073",
+      "gold": "referral",
+      "pred": "referral",
+      "confidence": 0.9,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": "Daniel Okoro",
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r074",
+      "gold": "referral",
+      "pred": "referral",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": "Kirsten Lowe",
+        "email": "kirsten.lowe@example.net"
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r075",
+      "gold": "unsubscribe",
+      "pred": "unsubscribe",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r076",
+      "gold": "unsubscribe",
+      "pred": "unsubscribe",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r077",
+      "gold": "unsubscribe",
+      "pred": "unsubscribe",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r078",
+      "gold": "unsubscribe",
+      "pred": "unsubscribe",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r079",
+      "gold": "out_of_office",
+      "pred": "out_of_office",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": "2026-06-12",
+      "referral": {
+        "name": "info@example.org",
+        "email": "info@example.org"
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r080",
+      "gold": "out_of_office",
+      "pred": "out_of_office",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": "2026-09-01",
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r081",
+      "gold": "out_of_office",
+      "pred": "out_of_office",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": "2026-06-14",
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r082",
+      "gold": "out_of_office",
+      "pred": "out_of_office",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r083",
+      "gold": "bounce",
+      "pred": "bounce",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r084",
+      "gold": "bounce",
+      "pred": "bounce",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r085",
+      "gold": "bounce",
+      "pred": "bounce",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r086",
+      "gold": "other",
+      "pred": "other",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r087",
+      "gold": "other",
+      "pred": "other",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r088",
+      "gold": "other",
+      "pred": "unsubscribe",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r089",
+      "gold": "other",
+      "pred": "other",
+      "confidence": 0.9,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r090",
+      "gold": "other",
+      "pred": "other",
+      "confidence": 0.8,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r091",
+      "gold": "interested",
+      "pred": "interested",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": [
+        "2026-06-04T14:00"
+      ]
+    },
+    {
+      "id": "r092",
+      "gold": "interested",
+      "pred": "interested",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": [
+        "2026-06-09",
+        "2026-06-10"
+      ]
+    },
+    {
+      "id": "r093",
+      "gold": "interested",
+      "pred": "interested",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": [
+        "2026-06-09"
+      ]
+    },
+    {
+      "id": "r094",
+      "gold": "interested",
+      "pred": "interested",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": [
+        "2026-06-05T09:00"
+      ]
+    },
+    {
+      "id": "r095",
+      "gold": "interested",
+      "pred": "interested",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": [
+        "2026-06-03T15:00",
+        "2026-06-03T16:00",
+        "2026-06-03T17:00",
+        "2026-06-04T09:00"
+      ]
+    },
+    {
+      "id": "r096",
+      "gold": "interested",
+      "pred": "interested",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": [
+        "2026-06-10"
+      ]
+    },
+    {
+      "id": "r097",
+      "gold": "interested",
+      "pred": "interested",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": [
+        "2026-06-08"
+      ]
+    },
+    {
+      "id": "r098",
+      "gold": "interested",
+      "pred": "interested",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r099",
+      "gold": "interested",
+      "pred": "interested",
+      "confidence": 0.9,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r100",
+      "gold": "interested",
+      "pred": "interested",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r101",
+      "gold": "interested",
+      "pred": "interested",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": [
+        "2026-06-03T11:00"
+      ]
+    },
+    {
+      "id": "r102",
+      "gold": "question",
+      "pred": "question",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r103",
+      "gold": "question",
+      "pred": "question",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r104",
+      "gold": "question",
+      "pred": "question",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r105",
+      "gold": "question",
+      "pred": "question",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r106",
+      "gold": "question",
+      "pred": "question",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r107",
+      "gold": "question",
+      "pred": "question",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r108",
+      "gold": "question",
+      "pred": "question",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r109",
+      "gold": "question",
+      "pred": "question",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r110",
+      "gold": "question",
+      "pred": "question",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r111",
+      "gold": "question",
+      "pred": "question",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r112",
+      "gold": "objection",
+      "pred": "objection",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r113",
+      "gold": "objection",
+      "pred": "objection",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r114",
+      "gold": "objection",
+      "pred": "objection",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r115",
+      "gold": "objection",
+      "pred": "objection",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r116",
+      "gold": "objection",
+      "pred": "objection",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r117",
+      "gold": "objection",
+      "pred": "objection",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r118",
+      "gold": "objection",
+      "pred": "objection",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r119",
+      "gold": "not_now",
+      "pred": "not_now",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": "2026-07-01",
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r120",
+      "gold": "not_now",
+      "pred": "not_now",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": "2026-06-16",
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r121",
+      "gold": "not_now",
+      "pred": "not_now",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": "2026-09-01",
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r122",
+      "gold": "not_now",
+      "pred": "not_now",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": "2026-06-08",
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r123",
+      "gold": "not_now",
+      "pred": "not_now",
+      "confidence": 0.9,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r124",
+      "gold": "not_now",
+      "pred": "not_now",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": "2026-07-01",
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r125",
+      "gold": "not_now",
+      "pred": "not_now",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": "2027-01-01",
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r126",
+      "gold": "referral",
+      "pred": "referral",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": "Monica Reyes",
+        "email": "monica.reyes@example.com"
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r127",
+      "gold": "referral",
+      "pred": "referral",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": "Thomas Lang",
+        "email": "thomas.lang@example.org"
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r128",
+      "gold": "referral",
+      "pred": "referral",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": "Dev",
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r129",
+      "gold": "referral",
+      "pred": "referral",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": "Priya",
+        "email": "priya@example.net"
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r130",
+      "gold": "referral",
+      "pred": "referral",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": "Colm Hegarty",
+        "email": "colm@example.org"
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r131",
+      "gold": "unsubscribe",
+      "pred": "unsubscribe",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r132",
+      "gold": "unsubscribe",
+      "pred": "unsubscribe",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r133",
+      "gold": "unsubscribe",
+      "pred": "unsubscribe",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r134",
+      "gold": "unsubscribe",
+      "pred": "unsubscribe",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r135",
+      "gold": "unsubscribe",
+      "pred": "unsubscribe",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r136",
+      "gold": "out_of_office",
+      "pred": "out_of_office",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": "2026-06-10",
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r137",
+      "gold": "out_of_office",
+      "pred": "out_of_office",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": "2026-06-29",
+      "referral": {
+        "name": "Sarah Mills",
+        "email": "sarah.mills@example.com"
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r138",
+      "gold": "out_of_office",
+      "pred": "out_of_office",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": "2026-06-15",
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r139",
+      "gold": "out_of_office",
+      "pred": "out_of_office",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": "2026-06-10",
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r140",
+      "gold": "out_of_office",
+      "pred": "out_of_office",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r141",
+      "gold": "bounce",
+      "pred": "bounce",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r142",
+      "gold": "bounce",
+      "pred": "bounce",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r143",
+      "gold": "bounce",
+      "pred": "bounce",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r144",
+      "gold": "other",
+      "pred": "other",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r145",
+      "gold": "other",
+      "pred": "bounce",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r146",
+      "gold": "other",
+      "pred": "other",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r147",
+      "gold": "other",
+      "pred": "other",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r148",
+      "gold": "other",
+      "pred": "other",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r149",
+      "gold": "other",
+      "pred": "interested",
+      "confidence": 0.9,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r150",
+      "gold": "other",
+      "pred": "other",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r151",
+      "gold": "interested",
+      "pred": "interested",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": [
+        "2026-06-03T16:00",
+        "2026-06-04T10:00"
+      ]
+    },
+    {
+      "id": "r152",
+      "gold": "interested",
+      "pred": "interested",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r153",
+      "gold": "interested",
+      "pred": "interested",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": [
+        "2026-06-04"
+      ]
+    },
+    {
+      "id": "r154",
+      "gold": "interested",
+      "pred": "interested",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": [
+        "2026-06-08T13:00",
+        "2026-06-09T13:00",
+        "2026-06-10T13:00",
+        "2026-06-11T13:00",
+        "2026-06-12T13:00"
+      ]
+    },
+    {
+      "id": "r155",
+      "gold": "interested",
+      "pred": "interested",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r156",
+      "gold": "interested",
+      "pred": "interested",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": [
+        "2026-06-05T09:00",
+        "2026-06-05T11:00"
+      ]
+    },
+    {
+      "id": "r157",
+      "gold": "interested",
+      "pred": "interested",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": [
+        "2026-06-09T10:00"
+      ]
+    },
+    {
+      "id": "r158",
+      "gold": "interested",
+      "pred": "interested",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r159",
+      "gold": "interested",
+      "pred": "question",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r160",
+      "gold": "interested",
+      "pred": "interested",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r161",
+      "gold": "question",
+      "pred": "question",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r162",
+      "gold": "question",
+      "pred": "question",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r163",
+      "gold": "question",
+      "pred": "question",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r164",
+      "gold": "question",
+      "pred": "question",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r165",
+      "gold": "question",
+      "pred": "question",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r166",
+      "gold": "question",
+      "pred": "question",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r167",
+      "gold": "question",
+      "pred": "question",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r168",
+      "gold": "question",
+      "pred": "question",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r169",
+      "gold": "question",
+      "pred": "question",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r170",
+      "gold": "objection",
+      "pred": "objection",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r171",
+      "gold": "objection",
+      "pred": "objection",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r172",
+      "gold": "objection",
+      "pred": "objection",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r173",
+      "gold": "objection",
+      "pred": "objection",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r174",
+      "gold": "objection",
+      "pred": "objection",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r175",
+      "gold": "objection",
+      "pred": "objection",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r176",
+      "gold": "objection",
+      "pred": "objection",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r177",
+      "gold": "not_now",
+      "pred": "not_now",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": "2026-07-01",
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r178",
+      "gold": "not_now",
+      "pred": "not_now",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": "2026-08-01",
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r179",
+      "gold": "not_now",
+      "pred": "not_now",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": "2026-12-02",
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r180",
+      "gold": "not_now",
+      "pred": "not_now",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": "2026-07-01",
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r181",
+      "gold": "not_now",
+      "pred": "not_now",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": "2026-09-01",
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r182",
+      "gold": "not_now",
+      "pred": "not_now",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": "2026-06-30",
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r183",
+      "gold": "not_now",
+      "pred": "not_now",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": "2026-07-01",
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r184",
+      "gold": "referral",
+      "pred": "referral",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": "Aurélie Petit",
+        "email": "aurelie.petit@example.org"
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r185",
+      "gold": "referral",
+      "pred": "referral",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": "Tom",
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r186",
+      "gold": "referral",
+      "pred": "referral",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": "Naledi",
+        "email": "sales@dlamini-consulting.example.com"
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r187",
+      "gold": "referral",
+      "pred": "referral",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": "Pim Janssen",
+        "email": "pim.janssen@example.net"
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r188",
+      "gold": "referral",
+      "pred": "referral",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": "Diane Holloway",
+        "email": "diane.holloway@example.com"
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r189",
+      "gold": "unsubscribe",
+      "pred": "unsubscribe",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r190",
+      "gold": "unsubscribe",
+      "pred": "unsubscribe",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r191",
+      "gold": "unsubscribe",
+      "pred": "unsubscribe",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r192",
+      "gold": "unsubscribe",
+      "pred": "unsubscribe",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r193",
+      "gold": "unsubscribe",
+      "pred": "unsubscribe",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r194",
+      "gold": "out_of_office",
+      "pred": "out_of_office",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": "2026-06-22",
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r195",
+      "gold": "out_of_office",
+      "pred": "out_of_office",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": "2026-06-05",
+      "referral": {
+        "name": "Anna",
+        "email": "anna@example.org"
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r196",
+      "gold": "out_of_office",
+      "pred": "out_of_office",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": "2026-06-14",
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r197",
+      "gold": "out_of_office",
+      "pred": "out_of_office",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": "2026-06-08",
+      "referral": {
+        "name": "Pedro",
+        "email": "pedro.garcia@example.com"
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r198",
+      "gold": "out_of_office",
+      "pred": "out_of_office",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r199",
+      "gold": "bounce",
+      "pred": "bounce",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r200",
+      "gold": "bounce",
+      "pred": "bounce",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r201",
+      "gold": "bounce",
+      "pred": "bounce",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r202",
+      "gold": "other",
+      "pred": "other",
+      "confidence": 1,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r203",
+      "gold": "other",
+      "pred": "other",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r204",
+      "gold": "other",
+      "pred": "unsubscribe",
+      "confidence": 0.9,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r205",
+      "gold": "other",
+      "pred": "other",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r206",
+      "gold": "other",
+      "pred": "other",
+      "confidence": 0.9,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r207",
+      "gold": "other",
+      "pred": "other",
+      "confidence": 0.95,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r208",
+      "gold": "other",
+      "pred": "other",
+      "confidence": 0.9,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r209",
+      "gold": "other",
+      "pred": "other",
+      "confidence": 0.8,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    },
+    {
+      "id": "r210",
+      "gold": "other",
+      "pred": "other",
+      "confidence": 0.85,
+      "source": "llm",
+      "retried": false,
+      "return_date": null,
+      "referral": {
+        "name": null,
+        "email": null
+      },
+      "proposed_times": []
+    }
+  ]
+}

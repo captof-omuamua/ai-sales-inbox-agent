@@ -1,0 +1,25 @@
+{
+  "name": "ai-sales-inbox-agent",
+  "version": "1.0.0",
+  "private": true,
+  "description": "n8n workflows that triage a B2B sales inbox and prep outbound, on real Gemini, HubSpot, Gmail and Google Calendar",
+  "license": "MIT",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "build": "node build/gen-workflows.js",
+    "setup": "node scripts/setup.js",
+    "n8n": "node scripts/start-n8n.js",
+    "bootstrap": "node scripts/bootstrap.js",
+    "credentials": "node scripts/create_credentials.js",
+    "hubspot:setup": "node scripts/hubspot_setup.js",
+    "publish": "node scripts/publish.js",
+    "test": "node --test tests/",
+    "eval": "node eval/run_classifier.js",
+    "eval:dry": "node eval/run_classifier.js --dry-run",
+    "e2e": "node tests/e2e.js",
+    "cleanup": "node scripts/cleanup.js",
+    "shots": "node scripts/screenshots.js",
+    "arch": "node scripts/make_architecture.js",
+    "results": "node scripts/render_results.js"
+  }
+}

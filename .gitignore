@@ -1,0 +1,18 @@
+# local state and secrets
+.n8n/
+.env
+secrets.env
+out/
+node_modules/
+*.log
+.cache/
+eval/cache/
+tmp/
+# generic
+.venv/
+test-results/
+playwright-report/
+workflows-dev/
+# local login notes / cookies (never commit)
+*login*.txt
+session.cookie

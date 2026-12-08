@@ -1,0 +1,6 @@
+{
+  "run_at": "2026-12-08T09:54:51.581Z",
+  "sample_size": 3,
+  "hubspot_ok": 3,
+  "note": "2-3 lead sample against real HubSpot. Gemini free-tier daily quota was exhausted at the time, so openers fell back to generic (llm-failed); the HubSpot company+contact upserts are what this run checks. Records deleted afterwards."
+}

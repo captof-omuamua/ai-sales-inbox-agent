@@ -1,0 +1,31 @@
+first_name,last_name,email,company,website,title
+Alex,Placeholder,alex.placeholder@example.com,Plausible Analytics,https://plausible.io,Head of Growth
+Jordan,Sample,jordan.sample@example.com,Fathom Analytics,https://usefathom.com,Head of Growth
+Taylor,Demo,taylor.demo@example.com,Buttondown,https://buttondown.com,Head of Growth
+Morgan,Testcase,morgan.testcase@example.com,Simple Analytics,https://simpleanalytics.com,Head of Growth
+Casey,Fictional,casey.fictional@example.com,Baremetrics,https://baremetrics.com,Head of Growth
+Riley,Example,riley.example@example.com,SavvyCal,https://savvycal.com,Head of Growth
+Jamie,Mockley,jamie.mockley@example.com,Formbricks,https://formbricks.com,Head of Growth
+Avery,Stand-in,avery.standin@example.com,Documenso,https://documenso.com,Head of Growth
+Quinn,Dummy,quinn.dummy@example.com,OpenStatus,https://openstatus.dev,Head of Growth
+Rowan,Specimen,rowan.specimen@example.com,UptimeRobot,https://uptimerobot.com,Head of Growth
+Sasha,Sampler,sasha.sampler@example.com,Healthchecks.io,https://healthchecks.io,Head of Growth
+Devon,Faux,devon.faux@example.com,Bannerbear,https://bannerbear.com,Head of Growth
+Harper,Pretend,harper.pretend@example.com,Cronitor,https://cronitor.io,Head of Growth
+Emery,Proxy,emery.proxy@example.com,Formspree,https://formspree.io,Head of Growth
+Parker,Nominal,parker.nominal@example.com,MailPace,https://mailpace.com,Head of Growth
+Reese,Notional,reese.notional@example.com,Pirsch,https://pirsch.io,Head of Growth
+Skyler,Make-Believe,skyler.makebelieve@example.com,Refine,https://refine.dev,Head of Growth
+Dana,Imaginary,dana.imaginary@example.com,NocoDB,https://nocodb.com,Head of Growth
+Robin,Token,robin.token@example.com,thoughtbot,https://thoughtbot.com,Head of Growth
+Kai,Trial,kai.trial@example.com,Bitovi,https://bitovi.com,Head of Growth
+Noel,Pilot,noel.pilot@example.com,Ministry of Programming,https://ministryofprogramming.com,Head of Growth
+Blair,Model,blair.model@example.com,Hanko,https://hanko.io,Head of Growth
+Cameron,Mimic,cameron.mimic@example.com,SparkLoop,https://sparkloop.app,Head of Growth
+Drew,Replica,drew.replica@example.com,Userlist,https://userlist.com,Head of Growth
+Ellis,Stub,ellis.stub@example.com,Tally,https://tally.so,Head of Growth
+Finley,Dry-Run,finley.dryrun@example.com,Feedback Fish,https://feedbackfish.com,Head of Growth
+Alex,Placeholder,alex.placeholder@example.com,Plausible Analytics (duplicate row),https://plausible.io,Head of Growth
+Pat,Typo,pat.typo@gmial.com,Cronitor,https://cronitor.io,Founder
+Sam,Disposable,sam@mailinator.com,Hanko,https://hanko.io,CTO
+Lee,Broken,lee.broken-at-example.com,Userlist,https://userlist.com,CEO

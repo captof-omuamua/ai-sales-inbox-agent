@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#61687B"/></marker></defs>
+<rect width="1200" height="720" fill="#F6F3EE"/>
+<text x="40" y="48" font-family="Inter,system-ui,sans-serif" font-size="26" font-weight="700" fill="#0F1A30" text-anchor="start">AI sales inbox agent</text>
+<text x="40" y="72" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="400" fill="#61687B" text-anchor="start">Every reply sorted and answered as a draft; the CRM always current. Nothing is ever sent to a prospect automatically.</text>
+<rect x="300" y="100" width="860" height="500" rx="16" fill="none" stroke="#B18886" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="318" y="124" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="600" fill="#B18886" text-anchor="start">Only these services see data: n8n, Gemini, HubSpot, Gmail, Google Calendar</text>
+<rect x="40" y="150" width="220" height="86" rx="10" fill="#fff" stroke="#253952" stroke-width="1.5"/>
+<text x="54" y="174" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600" fill="#0F1A30" text-anchor="start">Prospect replies</text>
+<text x="54" y="194" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="11" font-weight="400" fill="#61687B" text-anchor="start">Gmail demo inbox</text>
+<text x="54" y="211" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="11" font-weight="400" fill="#61687B" text-anchor="start">polled every minute</text>
+<rect x="40" y="270" width="220" height="86" rx="10" fill="#fff" stroke="#253952" stroke-width="1.5"/>
+<text x="54" y="294" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600" fill="#0F1A30" text-anchor="start">Leads CSV</text>
+<text x="54" y="314" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="11" font-weight="400" fill="#61687B" text-anchor="start">25 real companies</text>
+<text x="54" y="331" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="11" font-weight="400" fill="#61687B" text-anchor="start">fictional contacts</text>
+<rect x="40" y="390" width="220" height="86" rx="10" fill="#fff" stroke="#253952" stroke-width="1.5"/>
+<text x="54" y="414" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600" fill="#0F1A30" text-anchor="start">Company websites</text>
+<text x="54" y="434" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="11" font-weight="400" fill="#61687B" text-anchor="start">robots.txt respected</text>
+<text x="54" y="451" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="11" font-weight="400" fill="#61687B" text-anchor="start">1 req/s, 10 s timeout</text>
+<rect x="330" y="140" width="400" height="440" rx="14" fill="#0F1A30" stroke="#0F1A30" stroke-width="1.5"/>
+<text x="350" y="168" font-family="Inter,system-ui,sans-serif" font-size="15" font-weight="600" fill="#F6F3EE" text-anchor="start">n8n (self-hosted, localhost)</text>
+<rect x="350" y="185" width="360" height="92" rx="10" fill="#253952" stroke="#B18886" stroke-width="1.5"/>
+<text x="366" y="211" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600" fill="#F6F3EE" text-anchor="start">02 Inbox agent</text>
+<text x="366" y="232" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="11" font-weight="400" fill="#D9AB9E" text-anchor="start">skip rules, idempotent by message id</text>
+<text x="366" y="248" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="11" font-weight="400" fill="#D9AB9E" text-anchor="start">classify -> validate -> retry -> rules</text>
+<text x="366" y="264" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="11" font-weight="400" fill="#D9AB9E" text-anchor="start">route: slots, drafts, CRM writes</text>
+<rect x="350" y="290" width="360" height="78" rx="10" fill="#253952" stroke="#B18886" stroke-width="1.5"/>
+<text x="366" y="316" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600" fill="#F6F3EE" text-anchor="start">01 Lead prep</text>
+<text x="366" y="337" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="11" font-weight="400" fill="#D9AB9E" text-anchor="start">lead-verify -> robots -> text -> opener</text>
+<text x="366" y="353" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="11" font-weight="400" fill="#D9AB9E" text-anchor="start">quality gate: quote must be on the page</text>
+<rect x="350" y="380" width="360" height="62" rx="10" fill="#253952" stroke="#B18886" stroke-width="1.5"/>
+<text x="366" y="406" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600" fill="#F6F3EE" text-anchor="start">03 Daily digest</text>
+<text x="366" y="427" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="11" font-weight="400" fill="#D9AB9E" text-anchor="start">08:00 + manual webhook, counts + hot leads</text>
+<rect x="350" y="454" width="360" height="52" rx="10" fill="#253952" stroke="#B18886" stroke-width="1.5"/>
+<text x="366" y="480" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600" fill="#F6F3EE" text-anchor="start">00 Error handler</text>
+<text x="366" y="501" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="11" font-weight="400" fill="#D9AB9E" text-anchor="start">alert email, never a prospect</text>
+<rect x="350" y="518" width="360" height="48" rx="10" fill="none" stroke="#B18886" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="366" y="540" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="11" font-weight="400" fill="#D9AB9E" text-anchor="start">99 Test feeder (test only): messages.insert</text>
+<text x="366" y="556" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="11" font-weight="400" fill="#D9AB9E" text-anchor="start">src/*.js unit-tested, inlined at build time</text>
+<rect x="800" y="150" width="330" height="78" rx="10" fill="#fff" stroke="#253952" stroke-width="1.5"/>
+<text x="814" y="174" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600" fill="#0F1A30" text-anchor="start">Google Gemini (AI Studio key)</text>
+<text x="814" y="194" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="11" font-weight="400" fill="#61687B" text-anchor="start">classify JSON, draft text, openers</text>
+<text x="814" y="211" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="11" font-weight="400" fill="#61687B" text-anchor="start">free tier or paid</text>
+<rect x="800" y="250" width="330" height="78" rx="10" fill="#fff" stroke="#253952" stroke-width="1.5"/>
+<text x="814" y="274" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600" fill="#0F1A30" text-anchor="start">HubSpot free CRM</text>
+<text x="814" y="294" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="11" font-weight="400" fill="#61687B" text-anchor="start">contact, company, deal, task, note</text>
+<text x="814" y="311" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="11" font-weight="400" fill="#61687B" text-anchor="start">custom props: reply_category, next_follow_up...</text>
+<rect x="800" y="350" width="330" height="78" rx="10" fill="#fff" stroke="#253952" stroke-width="1.5"/>
+<text x="814" y="374" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600" fill="#0F1A30" text-anchor="start">Gmail (demo account)</text>
+<text x="814" y="394" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="11" font-weight="400" fill="#61687B" text-anchor="start">labels ai/&lt;category>, ai/processed</text>
+<text x="814" y="411" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="11" font-weight="400" fill="#61687B" text-anchor="start">DRAFTS in the thread (human sends)</text>
+<rect x="800" y="450" width="330" height="78" rx="10" fill="#fff" stroke="#253952" stroke-width="1.5"/>
+<text x="814" y="474" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600" fill="#0F1A30" text-anchor="start">Google Calendar</text>
+<text x="814" y="494" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="11" font-weight="400" fill="#61687B" text-anchor="start">free/busy only -> 3 proposed slots</text>
+<path d="M260 193 L330 215" stroke="#61687B" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+<path d="M260 313 L330 320" stroke="#61687B" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+<path d="M260 433 L330 335" stroke="#61687B" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+<path d="M730 215 L800 190" stroke="#61687B" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+<path d="M730 230 L800 285" stroke="#61687B" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+<path d="M730 250 L800 385" stroke="#61687B" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+<path d="M730 262 L800 485" stroke="#61687B" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+<rect x="800" y="630" width="330" height="62" rx="10" fill="#D9AB9E" stroke="#B18886" stroke-width="1.5"/>
+<text x="814" y="654" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600" fill="#0F1A30" text-anchor="start">A person reviews and sends</text>
+<text x="814" y="674" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="11" font-weight="400" fill="#61687B" text-anchor="start">the only path to a prospect</text>
+<path d="M965 528 L965 630" stroke="#61687B" stroke-width="1.6" fill="none" stroke-dasharray="5 4" marker-end="url(#a)"/>
+<rect x="330" y="630" width="400" height="62" rx="10" fill="#fff" stroke="#61687B" stroke-width="1.5"/>
+<text x="344" y="654" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600" fill="#0F1A30" text-anchor="start">eval/ and tests/</text>
+<text x="344" y="674" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="11" font-weight="400" fill="#61687B" text-anchor="start">210 hand-written replies, live metrics in results/</text>
+</svg>

@@ -1,0 +1,383 @@
+{
+  "run_at": "2026-12-08T09:52:47.488Z",
+  "n": 40,
+  "passed": 39,
+  "pass_rate": 0.975,
+  "category_match": 39,
+  "expected_skips": 1,
+  "latency_ms": {
+    "p50": 294044,
+    "p95": 581536,
+    "n": 39,
+    "note": "insert -> ai/processed label seen; resolution is the 30 s poll interval"
+  },
+  "results": [
+    {
+      "id": "r001",
+      "gold": "interested",
+      "predicted": "interested",
+      "human": false,
+      "latency_ms": 517967,
+      "pass": true,
+      "checks": []
+    },
+    {
+      "id": "r002",
+      "gold": "interested",
+      "predicted": "interested",
+      "human": false,
+      "latency_ms": 549288,
+      "pass": true,
+      "checks": []
+    },
+    {
+      "id": "r003",
+      "gold": "interested",
+      "predicted": "interested",
+      "human": false,
+      "latency_ms": 454798,
+      "pass": true,
+      "checks": []
+    },
+    {
+      "id": "r004",
+      "gold": "interested",
+      "predicted": "interested",
+      "human": false,
+      "latency_ms": 581537,
+      "pass": true,
+      "checks": []
+    },
+    {
+      "id": "r005",
+      "gold": "interested",
+      "predicted": "interested",
+      "human": false,
+      "latency_ms": 486653,
+      "pass": true,
+      "checks": []
+    },
+    {
+      "id": "r006",
+      "gold": "interested",
+      "predicted": "interested",
+      "human": false,
+      "latency_ms": 486652,
+      "pass": true,
+      "checks": []
+    },
+    {
+      "id": "r007",
+      "gold": "question",
+      "predicted": "question",
+      "human": false,
+      "latency_ms": 517966,
+      "pass": true,
+      "checks": []
+    },
+    {
+      "id": "r008",
+      "gold": "question",
+      "predicted": "question",
+      "human": false,
+      "latency_ms": 581536,
+      "pass": true,
+      "checks": []
+    },
+    {
+      "id": "r009",
+      "gold": "question",
+      "predicted": "question",
+      "human": false,
+      "latency_ms": 327104,
+      "pass": true,
+      "checks": []
+    },
+    {
+      "id": "r010",
+      "gold": "question",
+      "predicted": "question",
+      "human": false,
+      "latency_ms": 453413,
+      "pass": true,
+      "checks": []
+    },
+    {
+      "id": "r011",
+      "gold": "question",
+      "predicted": "question",
+      "human": false,
+      "latency_ms": 421710,
+      "pass": true,
+      "checks": []
+    },
+    {
+      "id": "r012",
+      "gold": "objection",
+      "predicted": "objection",
+      "human": false,
+      "latency_ms": 358559,
+      "pass": true,
+      "checks": []
+    },
+    {
+      "id": "r013",
+      "gold": "objection",
+      "predicted": "objection",
+      "human": false,
+      "latency_ms": 421710,
+      "pass": true,
+      "checks": []
+    },
+    {
+      "id": "r014",
+      "gold": "objection",
+      "predicted": "objection",
+      "human": false,
+      "latency_ms": 390253,
+      "pass": true,
+      "checks": []
+    },
+    {
+      "id": "r015",
+      "gold": "objection",
+      "predicted": "objection",
+      "human": false,
+      "latency_ms": 390253,
+      "pass": true,
+      "checks": []
+    },
+    {
+      "id": "r016",
+      "gold": "objection",
+      "predicted": "objection",
+      "human": false,
+      "latency_ms": 358559,
+      "pass": true,
+      "checks": []
+    },
+    {
+      "id": "r017",
+      "gold": "not_now",
+      "predicted": "not_now",
+      "human": false,
+      "latency_ms": 294045,
+      "pass": true,
+      "checks": []
+    },
+    {
+      "id": "r018",
+      "gold": "not_now",
+      "predicted": "not_now",
+      "human": false,
+      "latency_ms": 196126,
+      "pass": true,
+      "checks": []
+    },
+    {
+      "id": "r019",
+      "gold": "not_now",
+      "predicted": "not_now",
+      "human": false,
+      "latency_ms": 294045,
+      "pass": true,
+      "checks": []
+    },
+    {
+      "id": "r020",
+      "gold": "not_now",
+      "predicted": "not_now",
+      "human": false,
+      "latency_ms": 325954,
+      "pass": true,
+      "checks": []
+    },
+    {
+      "id": "r021",
+      "gold": "not_now",
+      "predicted": "not_now",
+      "human": false,
+      "latency_ms": 262515,
+      "pass": true,
+      "checks": []
+    },
+    {
+      "id": "r022",
+      "gold": "referral",
+      "predicted": "referral",
+      "human": false,
+      "latency_ms": 262515,
+      "pass": true,
+      "checks": []
+    },
+    {
+      "id": "r023",
+      "gold": "referral",
+      "predicted": "referral",
+      "human": false,
+      "latency_ms": 294044,
+      "pass": true,
+      "checks": []
+    },
+    {
+      "id": "r024",
+      "gold": "referral",
+      "predicted": "referral",
+      "human": false,
+      "latency_ms": 228211,
+      "pass": true,
+      "checks": []
+    },
+    {
+      "id": "r025",
+      "gold": "referral",
+      "predicted": "referral",
+      "human": false,
+      "latency_ms": 194835,
+      "pass": true,
+      "checks": []
+    },
+    {
+      "id": "r026",
+      "gold": "unsubscribe",
+      "predicted": "unsubscribe",
+      "human": false,
+      "latency_ms": 163359,
+      "pass": true,
+      "checks": []
+    },
+    {
+      "id": "r027",
+      "gold": "unsubscribe",
+      "predicted": "unsubscribe",
+      "human": false,
+      "latency_ms": 163359,
+      "pass": true,
+      "checks": []
+    },
+    {
+      "id": "r028",
+      "gold": "unsubscribe",
+      "predicted": "unsubscribe",
+      "human": false,
+      "latency_ms": 131495,
+      "pass": true,
+      "checks": []
+    },
+    {
+      "id": "r029",
+      "gold": "unsubscribe",
+      "predicted": "unsubscribe",
+      "human": false,
+      "latency_ms": 194835,
+      "pass": true,
+      "checks": []
+    },
+    {
+      "id": "r030",
+      "gold": "out_of_office",
+      "predicted": "out_of_office",
+      "human": false,
+      "latency_ms": 163359,
+      "pass": true,
+      "checks": []
+    },
+    {
+      "id": "r031",
+      "gold": "out_of_office",
+      "predicted": "out_of_office",
+      "human": false,
+      "latency_ms": 131496,
+      "pass": true,
+      "checks": []
+    },
+    {
+      "id": "r032",
+      "gold": "out_of_office",
+      "predicted": "out_of_office",
+      "human": false,
+      "latency_ms": 194835,
+      "pass": true,
+      "checks": []
+    },
+    {
+      "id": "r033",
+      "gold": "out_of_office",
+      "predicted": "out_of_office",
+      "human": false,
+      "latency_ms": 67152,
+      "pass": true,
+      "checks": []
+    },
+    {
+      "id": "r034",
+      "gold": "bounce",
+      "predicted": "bounce",
+      "human": false,
+      "latency_ms": 98330,
+      "pass": true,
+      "checks": []
+    },
+    {
+      "id": "r035",
+      "gold": "bounce",
+      "predicted": "bounce",
+      "human": false,
+      "latency_ms": 67152,
+      "pass": true,
+      "checks": []
+    },
+    {
+      "id": "r036",
+      "gold": "bounce",
+      "predicted": "bounce",
+      "human": false,
+      "latency_ms": 67152,
+      "pass": true,
+      "checks": []
+    },
+    {
+      "id": "r037",
+      "gold": "other",
+      "predicted": "other",
+      "human": true,
+      "latency_ms": 98329,
+      "pass": true,
+      "checks": []
+    },
+    {
+      "id": "r038",
+      "gold": "other",
+      "predicted": "referral",
+      "human": false,
+      "latency_ms": 98329,
+      "pass": false,
+      "checks": [
+        {
+          "name": "category matches gold",
+          "ok": false,
+          "detail": "predicted referral"
+        }
+      ]
+    },
+    {
+      "id": "r039",
+      "gold": "other",
+      "predicted": null,
+      "expected_skip": "no-reply-sender",
+      "human": false,
+      "latency_ms": null,
+      "pass": true,
+      "checks": []
+    },
+    {
+      "id": "r040",
+      "gold": "other",
+      "predicted": "other",
+      "human": true,
+      "latency_ms": 67151,
+      "pass": true,
+      "checks": []
+    }
+  ]
+}
